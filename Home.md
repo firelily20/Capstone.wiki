@@ -8,4 +8,4 @@ It will be useful for me to learn how to build a linux distro as well as help th
 
 [References Page](https://github.com/firelily20/Capstone/wiki/Reference-Page) 
 
-[Mind Map](https://github.com/firelily20/Capstone/blob/master/MindMap.md) 
+[Mind Map](https://github.com/firelily20/Capstone/wiki/Mind-Map) 
