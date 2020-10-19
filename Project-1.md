@@ -31,3 +31,18 @@ We decided on Linux Mint as the operating system. If for some reason it doesn't 
 8. On reboot, the Linux Mint OS was finished setting up. 
 
 #### Connect OS to cyber.local
+(Note: Wireguard VPN was the preferred application. Mo)
+1. Installed Wireguard - sudo apt install wireguard (included in the install was wireguard-tools)
+2. Moved/created personal config file to VM (Need to ask Duane for test users)
+3. Moved file to the path /etc/wireguard
+4. Following command will bring up the wireguard interface to execute on the specific config file - sudo wg-quick up <filename>
+5. Errored out. Needed to also install the package resolvconf
+6. Installed resolvconf - sudo apt install resolvconf
+7. Rexecuted command - sudo wg-quick up <filename> (Success)
+8. Following command will show the status of the wireguard connection. sudo wg
+9. Did an (ip a) to find IP address off interface. Assigned IP Address was 10.0.0.17/24
+10. Test connection to vcenter01.cyber.local (Success)
+11. Killed connection - sudo wg-quick down <filename>
+
+Link used: https://engineerworkshop.com/blog/how-to-set-up-a-wireguard-client-on-linux-with-conf-file/
+
