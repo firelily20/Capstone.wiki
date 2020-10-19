@@ -20,6 +20,6 @@ We decided on Linux Mint as the operating system. If for some reason it doesn't 
 
 
 #### Setup of chosen OS
-## Linux Mint
+##### Linux Mint
 
 #### Connect OS to cyber.local
