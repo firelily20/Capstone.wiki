@@ -21,5 +21,13 @@ We decided on Linux Mint as the operating system. If for some reason it doesn't 
 
 #### Setup of chosen OS
 ##### Linux Mint
+1. Grabbed the iso from http://mirrors.evowise.com/linuxmint/stable/20/linuxmint-20-cinnamon-64bit.iso
+2. Created VM via VMWare Workstation. 
+3. Allocated 2 GB RAM and 20 GB of HDD Space as resources.
+4. Booted up created VM
+5. Installed the OS onto the VM using the OEM install (mentions an oem-config.pl on )
+6. Used the following creds: (User-demouser)(Password-toor) 
+7. Rebooted VM 
+8. On reboot, the Linux Mint OS was finished setting up. 
 
 #### Connect OS to cyber.local
