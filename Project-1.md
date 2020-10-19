@@ -5,8 +5,8 @@
 
 
 ## Links
-References
-Project Board
+References \
+[Project Board](https://github.com/firelily20/Capstone/projects/1)
 
 ## Documentation
 Put Documentation Here
