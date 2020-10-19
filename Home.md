@@ -10,7 +10,5 @@ ChampOS will have commonly used security tools and other tools that would be nee
 [Project 1](https://github.com/firelily20/Capstone/wiki/Project-1)
 
 [References Page](https://github.com/firelily20/Capstone/wiki/Reference-Page)
-Linux Mint ISO: https://linuxmint.com/edition.php?id=281
-MX Linux found here: http://mirror.math.princeton.edu/pub/mxlinux-iso/MX/Final/MX-19.2_x64.iso
 
 [Mind Map](https://github.com/firelily20/Capstone/wiki/Mind-Map) 
