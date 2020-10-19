@@ -12,7 +12,8 @@ The first part of this project involves researching operating systems and decidi
 
 ## Links
 [References](https://github.com/firelily20/Capstone/wiki/Reference-Page) \
-[Project Board - Kanban](https://github.com/firelily20/Capstone/projects/1)
+[Project Board - Kanban](https://github.com/firelily20/Capstone/projects/1) \
+[ISOs Used](https://github.com/firelily20/Capstone/wiki/ISO-Distribution-Pages)
 
 ## Documentation
 #### Research different Operating Systems
