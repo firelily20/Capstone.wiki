@@ -18,7 +18,8 @@ The first part of this project involves researching operating systems and decidi
 #### Research different Operating Systems
 We decided on Linux Mint as the operating system. If for some reason it doesn't work out, we chose MX Linux as a backup. 
 
-#### Setup of chosen OS
 
+#### Setup of chosen OS
+## Linux Mint
 
 #### Connect OS to cyber.local
