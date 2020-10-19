@@ -2,8 +2,8 @@
 
 **Topic!** \
 ChampOS \
-A Linux distrabution for cyber.local. It is a service based project with the customers being Devin, Duane, and Adam G. I will be working with Young for this project. \
-ChampOS would have commonly used security tools and other tools that would be needed for classes.  
+A Linux distrabution for cyber.local. It is a service based project with the customers being Devin, Duane, and Adam G. Young Chen and Lily Jackson are working as a team on this project. \
+ChampOS will have commonly used security tools and other tools that would be needed for classes that could be used anywhere.  
 
 [Kanban](https://github.com/firelily20/Capstone/projects/1)
 
