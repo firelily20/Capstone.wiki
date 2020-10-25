@@ -1,0 +1,7 @@
+## Concerns and Implications 1 
+### Social and Cultural Concerns and Implications
+Our project won't be affecting many people as it is for Champlain students who are in Computer Networking and Cybersecurity classes. This is a small amount of students on Champlain's campus. Not all students have the same amount of technology available to them, especially as many students are currently remote. The school has been doing it's best to mitigate this by for example, sending first-year students computer that they can use for their 4 years on campus and helping other students get equipment that they need (1). This is great except that it started too late and there are still student who are waiting for their equipment. Our project will help all students by providing an OS that automatically connects to the cyber.local network, which if you aren't on campus is currently difficult to connect to. It will also have security tools implemented into the OS so it is a one stop shop for students who are in CNCS classes. Students, even before now, had issues with downloading certain tools as they can take up a lot of space and need higher processing power than some computers can do. There are several lists out there that specify what computers should have for this type of work (2). Our project will lower this as nothing will need to be stored and/or will it need to be processed on the hosting machine. 
+
+#### Sources 
+1. https://view.champlain.edu/faqs-covid-19/#1-academics-students 
+2. https://jvvg.com/best-laptop-for-cybersecurity/
