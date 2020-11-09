@@ -8,3 +8,4 @@ Since ChampOS is likely to be used remotely by students, there will be a couple 
 #### Sources 
 1. https://view.champlain.edu/faqs-covid-19/#1-academics-students 
 2. https://jvvg.com/best-laptop-for-cybersecurity/
+3. Maxouris, Christina CNN. “Schools in Covid: Cyberattacks. System Problems Slow Virtual Education.” CNN, 9 Sept. 2020, edition.cnn.com/2020/09/09/us/us-schools-distance-learning-problems/index.html.
