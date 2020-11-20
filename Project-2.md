@@ -2,7 +2,7 @@
 ### Demo Walkthrough of the Research
 [Link to Video]()
 
-Below are the Cyber classes I took that are in the cyber.local labs on campus and the tools used in them on the workstation computers.
+*Below are the Cyber classes I took that are in the cyber.local labs on campus and the tools used in them on the workstation computers.*
 #### CIT-140-01: Systems Software - Fall 2017
 * VMWare
 * Wireshark
