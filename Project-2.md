@@ -1,4 +1,4 @@
-## Security Tools: (Lily)
+## Research of Security Tools: (Lily)
 ### Demo Walkthrough of the Research
 [Link to Video]()
 
@@ -72,6 +72,6 @@
 
 
 
-## Wireguard: (Young)
+## Implementation of Security Tools: (Young)
 ### Demo
 [Link to Video]()
