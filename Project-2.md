@@ -59,7 +59,7 @@
 * RDP
 * An MS Office clone for lab submissions
 
-### Based on the above, tools that are needed are:
+### Based on the above, tools that are needed (as of 11/20/20):
 * Wireshark
 * SSH
 * Remmina
