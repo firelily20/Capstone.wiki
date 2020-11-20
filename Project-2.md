@@ -1,4 +1,7 @@
 ## Security Tools: (Lily)
+### Demo Walkthrough of the Research
+[Link to Video]()
+
 Below are the Cyber classes I took that are in the cyber.local labs on campus and the tools used in them on the workstation computers.
 #### CIT-140-01: Systems Software - Fall 2017
 * VMWare
@@ -41,7 +44,21 @@ Below are the Cyber classes I took that are in the cyber.local labs on campus an
 * Powershell
 * VMWare
 * Notepad
- 
+
+### I reached out to professors on 11/16/20 to ask what tools they want (2 have responded with tools list and 1 with a slew of questions as of 11/20/20)
+#### Devin
+* docker variant of your build to include a docker-compose file (registered on docker hub as well)
+* port forwarding.
+* VPN kungfu with wireguard
+* docker host networking where we put the docker server in say a /20 and everyone gets their own IP, we'd need to address routing with IS.
+
+#### Jason
+* Wireshark
+* Cisco Packet Tracer
+* VMWare
+* RDP
+* An MS Office clone for lab submissions
+
 ### Based on the above, tools that are needed are:
 * Wireshark
 * SSH
@@ -49,9 +66,12 @@ Below are the Cyber classes I took that are in the cyber.local labs on campus an
 * Nmap/Zenmap
 * VMware
 * Notepad
+* Some kind of MS Office variant (LibreOffice?)
 * Python
 * Packet Tracer
-### I reached out to professors on 11/16/20 to ask what tools they want, none have responded so far
+
 
 
 ## Wireguard: (Young)
+### Demo
+[Link to Video]()
