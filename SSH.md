@@ -12,5 +12,5 @@
 #### Testing the SSH Service.
 1. I had created another Mint VM on my computer to be the test machine to connect to. Set to bridge networking so it will have its own IP Address. 
 2. The IP Address of the new mint machine is 192.168.0.171. At the first connection, the host machine asked about the fingerprint of the new machine. 
-3. It was able to successfully connect and no further configs were found to be needed. <br>
+3. It was able to successfully connect and no further configurations was found to be needed. <br>
 (8)
