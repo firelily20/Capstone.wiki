@@ -10,5 +10,5 @@ In place of that, we had decided that it would be best for me to implement the s
 6. Notepad++
 7. Nmap
 
-## Next Project Goals:
+## Next Project/Sprint Goals:
 For our next project, we look either to get everything set up so we can implement our automatic VPN script. An alternative will be to look at installing our licensed software, with trial versions, and doing research to make our ChampOS able to become dockable, and research on creating an ISO of it. The docker variant will be used by Devin in his classes, while the ISO can be used by all students.
