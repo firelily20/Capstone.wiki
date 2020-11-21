@@ -79,15 +79,24 @@
 1. Install Remmina on Linux Mint - _sudo apt install remmina_
 2. Launch Remmina - _sudo remmina_
 3. Remmina Application Launches
+(3)
 
 #### Testing Remmina
 1. Connected to the cyber.local network via wireguard - _sudo wg-quick up (profile name)_
-
+(1)
 2. Check to make sure the VPN connection was up - _ip a_
-3. Computer was assigned the IP Address 
-3. In the Remmina application, click on the "+ button with a square"
-4. Opens up a new window asking for connection information.
-5. 
+(2)
+3. Computer was assigned the IP Address: 10.8.0.17/24  
+4. Launch Remmina application, click on the "+ button with a square"
+5. Opens up a new window asking for connection information.
+6. Input the server/computer you want to connect to - **I used "JOYCE310-05.cyber.local."** - as my test machine. **(Note: didn't input credentials for security)**
+(4)
+7. Certificate showed up asking to make sure you want to connect. Accept this certificate.
+(5)
+8. It will prompt for credentials and the domain to login. **(Note: Domain was selected as CYBER. Used my student account as the test user)**
+9. A new window will show up with the windows desktop. Although, there was an issue with the resolution. It was extremely small.
+10. After some research, it was found that the way to fix this was to check the "Use the client's resolution" in the settings.
+11. After reconnecting, the resolution was fixed! Remmina is ready to go on the image. 
 ### Installing and Testing SSH Server and Client
 ### Installing and Testing Wireshark
 ### Installing and Testing Python
