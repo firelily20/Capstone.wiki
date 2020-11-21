@@ -96,8 +96,9 @@
 8. It will prompt for credentials and the domain to login. **(Note: Domain was selected as CYBER. Used my student account as the test user)**
 9. A new window will show up with the windows desktop. Although, there was an issue with the resolution. It was extremely small.
 10. After some research, it was found that the way to fix this was to check the "Use the client's resolution" in the settings before initiating the connection. <br>
-(7)
+(9)
 11. After reconnecting, the resolution was fixed! Remmina is ready to go on the OS.
+(9)
 ### Implementing SSH Server and Client
 (Note: SSH, like RDP, is a way to connect and control a remote computer. This option was provided so that students can still connect to any Linux servers or servers that require an SSH connection)
 #### Installing SSH Server 
@@ -112,6 +113,13 @@
 (8)
 
 ### Installing and Testing Wireshark
+### Implementing Remmina
+(Note: )
+#### Installing Remmina 
+1. Install Remmina on Linux Mint - _sudo apt install remmina_
+2. Launch Remmina - _sudo remmina_
+3. Remmina Application Launches
+(3)
 ### Installing and Testing Python
 ### Installing and Testing Packet Tracer 
 ### Installing and Testing Notepad++
