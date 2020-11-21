@@ -14,3 +14,5 @@
 2. The IP Address of the new mint machine is 192.168.0.171. At the first connection, the host machine asked about the fingerprint of the new machine. 
 3. It was able to successfully connect and no further configurations was found to be needed. <br>
 (8)
+#### References:
+https://www.itzgeek.com/how-tos/linux/ubuntu-how-tos/how-to-enable-ssh-on-ubuntu-18-04-linux-mint-19-debian-9.html
