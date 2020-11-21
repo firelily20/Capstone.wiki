@@ -1,5 +1,5 @@
 ### Implementing Remmina
-(Note: Remmina is an RDP client that can be installed on most Linux distros, It is open source and has widely used in the industry. Seeing as the premises of ChampOs was to allow students to connect to the cyber.local network, Remmina was installed to allow students to RDP into lab computers.)
+(Note: Remmina is an RDP client that can be installed on most Linux distros, It is open source and has widely used in the industry. Seeing as the premises of ChampOs was to allow students to connect to the cyber.local network, Remmina was installed to allow students to RDP into lab computers.) <br>
 (Note 2: All commands are in _italics_. All things in **bold** are things that are input when testing)
 
 #### Installing Remmina 
