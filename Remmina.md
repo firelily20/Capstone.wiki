@@ -27,3 +27,7 @@
 (9)
 11. After reconnecting, the resolution was fixed! Remmina is ready to go on the OS. <br>
 (9)
+
+#### References:
+https://remmina.org/how-to-install-remmina/
+https://www.reddit.com/r/Remmina/comments/as051a/problem_with_window_size/
