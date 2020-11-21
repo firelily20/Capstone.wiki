@@ -75,6 +75,7 @@
 ## Implementation of Security Tools: (Young)
 ### Implementing Remmina
 (Note: Remmina is an RDP client that can be installed on most Linux distros, It is open source and has widely used in the industry. Seeing as the premises of ChampOs was to allow students to connect to the cyber.local network, Remmina was installed to allow students to RDP into lab computers.)
+
 #### Installing Remmina 
 1. Install Remmina on Linux Mint - _sudo apt install remmina_
 2. Launch Remmina - _sudo remmina_
@@ -99,28 +100,45 @@
 (9)
 11. After reconnecting, the resolution was fixed! Remmina is ready to go on the OS.
 (9)
+
+
 ### Implementing SSH Server and Client
 (Note: SSH, like RDP, is a way to connect and control a remote computer. This option was provided so that students can still connect to any Linux servers or servers that require an SSH connection)
+
 #### Installing SSH Server 
 1. Install Remmina on Linux Mint - _sudo apt install ssh_
 2. Checking to see if ssh is working  - _sudo systemctl status ssh_ <br>
-(6)
 3. Service is started and seems to be functional. 
+(6)
+
 #### Testing the SSH Service.
 1. I had created another Mint VM on my computer to be the test machine to connect to. Set to bridge networking so it will have its own IP Address. 
 2. The IP Address of the new mint machine is 192.168.0.171. At the first connection, the host machine asked about the fingerprint of the new machine. 
 3. It was able to successfully connect and no further configs were found to be needed. <br>
 (8)
 
-### Installing and Testing Wireshark
-### Implementing Remmina
-(Note: )
-#### Installing Remmina 
-1. Install Remmina on Linux Mint - _sudo apt install remmina_
-2. Launch Remmina - _sudo remmina_
-3. Remmina Application Launches
-(3)
-### Installing and Testing Python
+### Implementing Wireshark
+(Note: Wireshark is a networking tool used to monitor network connections)
+
+#### Installing Wireshark
+1. Install Wireshark on Linux Mint - _sudo apt install Wireshark -y_
+2. It will prompt to install dumpcap. It was decided to allow this to install.
+3. Launching Wireshark - _sudo wireshark_
+(10)
+
+#### Testing Wireshark
+1. To test Wireshark, I had downloaded a pcap file from the Wireshark website. 
+2. I attempted to view this pcap file and ran various display filters. 
+3. The pcap was able to be seen and all of the filters worked.
+(11)
+
+### Implementing Python
+(Note: Seeing as some of the classes require some python, we wanted to include a python environment for the students)
+#### Installing Python Environment
+1. Install python3 - _sudo apt install python3 _
+2. T
+2. 
+
 ### Installing and Testing Packet Tracer 
 ### Installing and Testing Notepad++
 ### Installing and Testing Nmap
