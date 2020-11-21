@@ -72,6 +72,6 @@
 
 
 
-## [https://github.com/firelily20/Capstone/wiki/Implementing-Security-Tools-(YOUNG)] (Implementation of Security Tools: (Young))
+## [Implementation of Security Tools: (Young)](https://github.com/firelily20/Capstone/wiki/Implementing-Security-Tools-(YOUNG))
 ## Demo
 [Link to Video]()
