@@ -4,7 +4,7 @@
 #### Installing SSH Server 
 1. Install Remmina on Linux Mint - _sudo apt install ssh_
 2. Checking to see if ssh is working  - _sudo systemctl status ssh_ <br>
-3. Service is started and seems to be functional. 
+3. Service is started and seems to be functional. <br>
 (6)
 
 #### Testing the SSH Service.
