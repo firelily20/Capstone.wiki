@@ -11,7 +11,7 @@
 
 #### Testing Remmina
 1. Connected to the cyber.local network via wireguard - _sudo wg-quick up (profile name)_ <br>
-(1)
+(https://drive.google.com/file/d/1xiOrVpgh2d_PeeYEWXFa2f1y8nkG7nWn/view?usp=sharing)
 2. Check to make sure the VPN connection was up - _ip a_ <br>
 (2)
 3. Computer was assigned the IP Address: 10.8.0.17/24  
