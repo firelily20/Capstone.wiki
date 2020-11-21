@@ -1,5 +1,7 @@
 ### Implementing SSH Server and Client
-(Note: SSH, like RDP, is a way to connect and control a remote computer. This option was provided so that students can still connect to any Linux servers or servers that require an SSH connection)
+(Note: SSH, like RDP, is a way to connect and control a remote computer. This option was provided so that students can still connect to any Linux servers or servers that require an SSH connection) <br>
+<br>
+(Note 2: All commands are in _italics_.)
 
 #### Installing SSH Server 
 1. Install Remmina on Linux Mint - _sudo apt install ssh_
