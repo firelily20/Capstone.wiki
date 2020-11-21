@@ -14,6 +14,10 @@ In place of that, we had decided that it would be best for me to implement the s
 Most of the tools on the list were all installed seamlessly and without a hitch. We did run into an issue with the resolution size with the application Remmina, but we were able to overcome that with a bit of research. The other tool that we thought we might have an issue with is Packet Tracer. Packet Tracer is traditionally a Windows tool, but has a Linux variant. I have had issues with this variant, in the past, while being a domain admin. Luckily, it seems fine in this build and works as intended! 
 
 
+## Project 2 Demo Video:
+[Link to Demo] ()
+
 
 ## Next Project/Sprint Goals:
 For our next project, we look either to get everything set up so we can implement our automatic VPN script. An alternative will be to look at installing our licensed software, with trial versions, and doing research to make our ChampOS able to become dockable, and research on creating an ISO of it. The docker variant will be used by Devin in his classes, while the ISO can be used by all students.
+
