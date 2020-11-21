@@ -16,8 +16,8 @@ This is Python's default and open source IDE environment. It's very lackluster c
 (12)
 2. To test the idle3 environment, I had launched it from the terminal. <br>
 3. A new window popped up and it looks to be a python environment.
+4. Testing it using the same function worked! <br>
 (13)
-4. Testing it using the same function worked! 
 #### References:
 https://vitux.com/how-to-install-idle-python-ide-on-your-ubuntu/
 https://realpython.com/python-testing/
