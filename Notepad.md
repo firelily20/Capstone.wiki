@@ -1,5 +1,7 @@
 ### Implementing Notepad++
-(Note: Notepad++ is a fun lightweight source code editor. There is a Linux like variant called notepadqq)
+(Note: Notepad++ is a fun lightweight source code editor. There is a Linux like variant called notepadqq) <br>
+<br>
+(Note 2: All commands are in _italics_.)
 
 #### Installing Notepad++
 1. Before installing Notepad++, we need to install snapd so the OS has the capability to access the snap store. 
