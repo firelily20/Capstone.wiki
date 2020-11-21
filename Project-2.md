@@ -73,8 +73,21 @@
 
 
 ## Implementation of Security Tools: (Young)
-### Installing and Testing Remmina
+### Implementing Remmina
+(Note: Remmina is an RDP client that can be installed on most Linux distros, It is open source and has widely used in the industry. Seeing as the premises of ChampOs was to allow students to connect to the cyber.local network, Remmina was installed to allow students to RDP into lab computers.)
+#### Installing Remmina 
+1. Install Remmina on Linux Mint - _sudo apt install remmina_
+2. Launch Remmina - _sudo remmina_
+3. Remmina Application Launches
 
+#### Testing Remmina
+1. Connected to the cyber.local network via wireguard - _sudo wg-quick up (profile name)_
+
+2. Check to make sure the VPN connection was up - _ip a_
+3. Computer was assigned the IP Address 
+3. In the Remmina application, click on the "+ button with a square"
+4. Opens up a new window asking for connection information.
+5. 
 ### Installing and Testing SSH Server and Client
 ### Installing and Testing Wireshark
 ### Installing and Testing Python
