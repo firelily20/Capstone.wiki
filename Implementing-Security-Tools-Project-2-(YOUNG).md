@@ -11,7 +11,7 @@ In place of that, we had decided that it would be best for me to implement the s
 7. [Nmap](https://github.com/firelily20/Capstone/wiki/NMAP)
 
 ## Project Outcomes:
-Most of the tools on the list were all installed seamlessly and without a hitch. We did run into an issue with the resolution size with the application Remmina, but we were able to overcome that with a bit of research. The other tool that we thought we might have an issue with is Packet Tracer. Packet Tracer is traditionally a Windows tool, but has a Linux variant. I have had issues with this variant, in the past, while being a domain admin. Luckily, it seems fine in this build and works as intended! 
+Most of the tools on the list were all installed seamlessly and without a hitch. We did run into an issue with the resolution size with the application Remmina, but we were able to overcome that with a bit of research. The other tool that we thought we might have an issue with is Packet Tracer. Packet Tracer is traditionally a Windows tool, but has a Linux variant. I have had issues with this variant, in the past, while being a domain admin. Sadly, it would see that there is still an issue with this variant. I have another solution that I can try in the next sprint. 
 
 
 ## Project 2 Demo Video:
