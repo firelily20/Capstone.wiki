@@ -1,5 +1,7 @@
 ### Implementing Wireshark
-(Note: Wireshark is a networking tool used to monitor network connections)
+(Note: Wireshark is a networking tool used to monitor network connections) <br>
+<br>
+(Note 2: All commands are in _italics_. All things in **bold** are things that are input when testing)
 
 #### Installing Wireshark
 1. Install Wireshark on Linux Mint - _sudo apt install Wireshark -y_
