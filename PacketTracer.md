@@ -1,18 +1,20 @@
 ### Implementing PacketTracer
-(Note: Packettracer is a tool that is used to mimic network environments and allows students to get hands knowledge of cisco command line and their devices) <br>
+(Note: Packet Tracer is a tool that is used to mimic network environments and allows students to get hands knowledge of cisco command line and their devices) <br>
 <br>
 (Note 2: All commands are in _italics_.)
 
-#### Installing SSH Server 
-1. Install Remmina on Linux Mint - _sudo apt install ssh_
-2. Checking to see if ssh is working  - _sudo systemctl status ssh_ <br>
-3. Service is started and seems to be functional. <br>
-(6)
+#### Installing Packet Tracer
+1. Before installing Packet Tracer, we need to install snapd so the OS has the capability to access the snap store. 
+2. To install snpad, we must first need to edit the os preferences. To do this we ran the command - _sudo rm /etc/apt/preferences.d/nosnap.pref_
+3. After that, we run the command _sudo apt update_ to update the OS
+4. After that, we run the command _sudo apt install snapd_ to install the snap store on to the computer.
+5. Now that the snap store is installed, time to install Notepad++ using the command - _sudo snap install packettracer --edge_
+6. Packet Tracer seemed to install fine. 
 
-#### Testing the SSH Service.
-1. I had created another Mint VM on my computer to be the test machine to connect to. Set to bridge networking so it will have its own IP Address. 
-2. The IP Address of the new mint machine is 192.168.0.171. At the first connection, the host machine asked about the fingerprint of the new machine. 
-3. It was able to successfully connect and no further configurations was found to be needed. <br>
-(8)
+#### Testing Packet Tracer
+1. Attempted to launch packet tracer via -_ sudo packettracer_
+2. The command seemed to launch, but nothing happened. 
+3. After some further research, I want able to find a reason. Although, I have another solution in mind for the future. 
+
 #### References:
-https://www.itzgeek.com/how-tos/linux/ubuntu-how-tos/how-to-enable-ssh-on-ubuntu-18-04-linux-mint-19-debian-9.html
+https://snapcraft.io/install/packettracer/ubuntu
