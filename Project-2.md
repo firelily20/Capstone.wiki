@@ -95,9 +95,22 @@
 (5)
 8. It will prompt for credentials and the domain to login. **(Note: Domain was selected as CYBER. Used my student account as the test user)**
 9. A new window will show up with the windows desktop. Although, there was an issue with the resolution. It was extremely small.
-10. After some research, it was found that the way to fix this was to check the "Use the client's resolution" in the settings before initiating the connection.
+10. After some research, it was found that the way to fix this was to check the "Use the client's resolution" in the settings before initiating the connection. <br>
+(7)
 11. After reconnecting, the resolution was fixed! Remmina is ready to go on the OS.
-### Installing and Testing SSH Server and Client
+### Implementing SSH Server and Client
+(Note: SSH, like RDP, is a way to connect and control a remote computer. This option was provided so that students can still connect to any Linux servers or servers that require an SSH connection)
+#### Installing SSH Server 
+1. Install Remmina on Linux Mint - _sudo apt install ssh_
+2. Checking to see if ssh is working  - _sudo systemctl status ssh_ <br>
+(6)
+3. Service is started and seems to be functional. 
+#### Testing the SSH Service.
+1. I had created another Mint VM on my computer to be the test machine to connect to. Set to bridge networking so it will have its own IP Address. 
+2. The IP Address of the new mint machine is 192.168.0.171. At the first connection, the host machine asked about the fingerprint of the new machine. 
+3. It was able to successfully connect and no further configs were found to be needed. <br>
+(8)
+
 ### Installing and Testing Wireshark
 ### Installing and Testing Python
 ### Installing and Testing Packet Tracer 
