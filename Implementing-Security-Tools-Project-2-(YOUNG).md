@@ -15,7 +15,7 @@ Most of the tools on the list were all installed seamlessly and without a hitch.
 
 
 ## Project 2 Demo Video:
-[Link to Demo] ()
+[Project 2 Demo]()
 
 
 ## Next Project/Sprint Goals:
