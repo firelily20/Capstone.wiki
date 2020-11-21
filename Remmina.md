@@ -23,5 +23,5 @@
 9. A new window will show up with the windows desktop. Although, there was an issue with the resolution. It was extremely small.
 10. After some research, it was found that the way to fix this was to check the "Use the client's resolution" in the settings before initiating the connection. <br>
 (9)
-11. After reconnecting, the resolution was fixed! Remmina is ready to go on the OS.
+11. After reconnecting, the resolution was fixed! Remmina is ready to go on the OS. <br>
 (9)
