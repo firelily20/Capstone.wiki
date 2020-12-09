@@ -11,6 +11,8 @@ ChampOS will have commonly used security tools and other tools that would be nee
 
 [Project 2](https://github.com/firelily20/Capstone/wiki/Project-2)
 
+[Background and History](https://github.com/firelily20/Capstone/wiki/Background-and-History)
+
 [Concerns and Implications](https://github.com/firelily20/Capstone/wiki/Concerns-and-Implications)
 
 [References Page](https://github.com/firelily20/Capstone/wiki/Reference-Page)
