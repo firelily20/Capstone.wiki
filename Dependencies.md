@@ -1,0 +1,1 @@
+The biggest thing out our control is the Q&A portion in sprint 3. We will be relying on professors to get back to us which can take a awhile as professors are busy. We will work out a plan to make sure we get everyone's feedback.
