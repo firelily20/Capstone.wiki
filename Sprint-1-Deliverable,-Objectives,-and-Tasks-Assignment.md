@@ -14,12 +14,12 @@ https://github.com/firelily20/Capstone/milestone/3 <br>
 <br>
 <br>
 For a more in-depth view, please use the links below:  <br>
-Young Tasks: <br>
-[Rebuild OS] (https://github.com/firelily20/Capstone/projects/2#card-54093197) <br>
-[Tool Implementation] (https://github.com/firelily20/Capstone/projects/2#card-51136858) <br>
-[Automatic VPN] (https://github.com/firelily20/Capstone/projects/2#card-51136953) <br>
+Young's Tasks: <br>
+[Rebuild OS](https://github.com/firelily20/Capstone/projects/2#card-54093197) <br>
+[Tool Implementation](https://github.com/firelily20/Capstone/projects/2#card-51136858) <br>
+[Automatic VPN](https://github.com/firelily20/Capstone/projects/2#card-51136953) <br>
 <br>
-Lily Tasks: <br>
-[Clean Up Github] (https://github.com/firelily20/Capstone/projects/2#card-54093519) <br>
-[Docker Research] (https://github.com/firelily20/Capstone/projects/2#card-51137133) <br>
-[OS to ISO Research] (https://github.com/firelily20/Capstone/projects/2#card-51136967) <br>
+Lily's Tasks: <br>
+[Clean Up Github](https://github.com/firelily20/Capstone/projects/2#card-54093519) <br>
+[Docker Research](https://github.com/firelily20/Capstone/projects/2#card-51137133) <br>
+[OS to ISO Research](https://github.com/firelily20/Capstone/projects/2#card-51136967) <br>
