@@ -1,1 +1,1 @@
-Sprint Deliverable, Objectives, and Tasks Assignment
+[Sprint Deliverable, Objectives, and Tasks Assignment](https://github.com/firelily20/Capstone/wiki/Sprint-1-Deliverable,-Objectives,-and-Tasks-Assignment)
