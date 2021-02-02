@@ -12,7 +12,6 @@ One of the main tasks for sprint 1 is finishing up the tool implementation. Youn
 For a general view of assignments use the following link: <br>
 https://github.com/firelily20/Capstone/milestone/3 <br>
 <br>
-<br>
 For a more in-depth view, please use the links below:  <br>
 Young's Tasks: <br>
 [Rebuild OS](https://github.com/firelily20/Capstone/projects/2#card-54093197) <br>
