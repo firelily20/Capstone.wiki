@@ -11,9 +11,9 @@ ChampOS will have commonly used security tools and other tools that would be nee
 
 [Sprint 1](https://github.com/firelily20/Capstone/wiki/Sprint-1)
 
-[Young's Reflections]()
+[Young's Reflections](https://github.com/firelily20/Capstone/wiki/Young's-Reflections)
 
-[Lily's Reflections]()
+[Lily's Reflections](https://github.com/firelily20/Capstone/wiki/Lily's-Reflections)
 
 [References Page](https://github.com/firelily20/Capstone/wiki/Reference-Page)
 
