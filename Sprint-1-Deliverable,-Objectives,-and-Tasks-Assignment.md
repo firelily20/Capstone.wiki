@@ -9,17 +9,17 @@ One of the main tasks for sprint 1 is finishing up the tool implementation. Youn
 * Cleanup Github Wiki
 
 ### Discrete Tasks:
-For a general view of assignments use the following link:
-https://github.com/firelily20/Capstone/milestone/3
-
-
-For a more in-depth view, please use the links below:  
-Young Tasks:
-Rebuild OS (https://github.com/firelily20/Capstone/projects/2#card-54093197)
-Tool Implementation (https://github.com/firelily20/Capstone/projects/2#card-51136858)
-Automatic VPN (https://github.com/firelily20/Capstone/projects/2#card-51136953)
-
-Lily Tasks: 
-Clean Up Github (https://github.com/firelily20/Capstone/projects/2#card-54093519)
-Docker Research (https://github.com/firelily20/Capstone/projects/2#card-51137133)
-OS to ISO Research (https://github.com/firelily20/Capstone/projects/2#card-51136967)
+For a general view of assignments use the following link: <br>
+https://github.com/firelily20/Capstone/milestone/3 <br>
+<br>
+<br>
+For a more in-depth view, please use the links below:  <br>
+Young Tasks: <br>
+[Rebuild OS] (https://github.com/firelily20/Capstone/projects/2#card-54093197) <br>
+[Tool Implementation] (https://github.com/firelily20/Capstone/projects/2#card-51136858) <br>
+[Automatic VPN] (https://github.com/firelily20/Capstone/projects/2#card-51136953)
+<br>
+Lily Tasks: <br>
+[Clean Up Github] (https://github.com/firelily20/Capstone/projects/2#card-54093519) <br>
+[Docker Research] (https://github.com/firelily20/Capstone/projects/2#card-51137133) <br>
+[OS to ISO Research] (https://github.com/firelily20/Capstone/projects/2#card-51136967) <br>
