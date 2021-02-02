@@ -9,6 +9,8 @@ ChampOS will have commonly used security tools and other tools that would be nee
 
 [Semester 2 Kanban](https://github.com/firelily20/Capstone/projects/2)
 
+[Sprint 1](https://github.com/firelily20/Capstone/wiki/Sprint-1)
+
 [Background and History](https://github.com/firelily20/Capstone/wiki/Background-and-History)
 
 [Abstract, Problem, and Purpose](https://github.com/firelily20/Capstone/wiki/Abstract,-Problem,-and-Purpose)
