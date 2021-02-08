@@ -1,8 +1,17 @@
 ## Sprint 1
 ### Week 1 (2/1/21 - 2/7/21) 
-* Planned Meeting with Duane about VPN
-* Fixed up Wiki
+Tasks completed:
+* Meeting held with Duane about VPN config file hosting
 * Submitted Sprint Deliverable, Objectives, and Tasks Assignment
+* Rebuilt new base image
+* Partial research on "Automatic VPN"
+* Research on tools that we had trouble installing
+
+The issues I encountered were that the base image had to be rebuilt. Due to a corrupted hard drive, I rebuilt the base image this week and did further research on the tool implementation. The rebuild was easy due to prior documentation. In terms of tools implementation, I have research done on why 2 of our tools failed to install last semester. 
+
+In terms of skills acquired/strengthened, we had a discussion with Duane on the VPN configuration. He explained to us how things would work on the server-side and what we needed to fully implement the client-side. I also learned quite a decent amount about why certain tools fail on Linux distros. Lastly, I've learned to back up my image in multiple places... 
+
+For next week, I plan to utilize the tool implementation research and finish up installing the remaining tools. On top of that, I plan to have the automatic VPN set up and ready for testing by the end of the sprint. 
 
 ### Week 2 (2/8/21 - 2/14/21)
 
