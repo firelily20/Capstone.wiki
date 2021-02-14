@@ -14,7 +14,17 @@ For new/improved skills, we had a meeting with Duane to better understand how th
 For next week, my focus is to research the conversion of the OS to an ISO and make a plan for doing that. This will help with moving it over to a flash drive as well as docker set up we are doing in Sprint 2. 
 
 ### Week 2 (2/8/21 - 2/14/21)
+Tasks Completed:
+* Researched different ways to create an ISO from an OS
+* Created a page on the wiki 
+* Wrote up the research 
+* Met up with Adam for a check in
 
+The only issue I had this week was Young and I had problems meeting this week because life kept getting in the way. Next will be better especially with us having to write the End of Sprint report.
+
+For New/Improved Skills, I learned a lot about ISOs and the many ways for creating them. I also learned that there are not many walkthroughs that say how to do it. 
+
+Next week my focus is to start Docker research as the next sprint is all about putting ChampOS into Docker and how that will be hosted and controlled.
 
 ### Week 3 (2/15/21 - 2/21/21)
 
