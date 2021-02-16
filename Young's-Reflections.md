@@ -15,6 +15,17 @@ For next week, I plan to utilize the tool implementation research and finish up 
 
 ### Week 2 (2/8/21 - 2/14/21)
 
+Tasks completed:
+* Worked on base image
+* Submitted Capstone assignments.
+* More research on "Automatic VPN"
+* Attempted to use new methods to install tools.
+
+The issues I encountered were that the one of the tools is still failing on install. Packetracer is really really not liking Linux workstations. I have done further research and have a about two more methods to try.  
+
+In terms of skills acquired/strengthened, I learned more about different ways to install applications to Linux. Most of my tools have packages already in the repository, but a few I had to install via a .deb file and others through snapd. Both were methods I have used before, but it was good to have a refresher. Other than that, there was just more research on client side vpn. 
+
+For next week, I plan to do more research on packetracer installs and attempt to implement the “Automatic” VPN script. After that, I would look to testing Lily’s methods for converting out image into an ISO.
 
 ### Week 3 (2/15/21 - 2/21/21)
 
