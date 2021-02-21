@@ -5,7 +5,7 @@
 https://docs.docker.com/docker-id/
 
 ### Docker variant with a Docker compose file:
-https://docs.docker.com/compose/
+https://docs.docker.com/compose/ \
 https://docs.docker.com/compose/gettingstarted/ 
 
 ### Setting up the OS as a Docker Compose File
