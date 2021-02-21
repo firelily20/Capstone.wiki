@@ -1,5 +1,5 @@
 ## Below are links to convert the OS to Docker as Devin wanted 
-[Listed here is what he wanted](https://github.com/firelily20/Capstone/wiki/Project-2)
+[*Listed here is what Devin wanted*](https://github.com/firelily20/Capstone/wiki/Project-2)
 
 ### Registering on Docker Hub:
 https://docs.docker.com/docker-id/
