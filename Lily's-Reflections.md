@@ -27,7 +27,17 @@ For New/Improved Skills, I learned a lot about ISOs and the many ways for creati
 Next week my focus is to start Docker research as the next sprint is all about putting ChampOS into Docker and how that will be hosted and controlled.
 
 ### Week 3 (2/15/21 - 2/21/21)
+Tasks Completed:
+* Started Docker Research
+* Formatted the Github wiki
+* Made sure the Kanban stayed up to date
+* Met up with Adam
 
+The issue I had this week was I lost internet for half the week because of the Texas snowstorm. I also had to do a lot of extra preparations (just in case the power or water went out) that took a lot of my time away. Young and I were unable to meet much at all this week.
+
+I learned some about how Docker works but I'm hoping to learn more at the beginning of next week.
+
+Next week, Young and I will meet to figure out Sprint 2. I will also finish the Docker research. 
 
 ## Sprint 2
 ### Week 1 (2/22/21 - 2/28/21)
