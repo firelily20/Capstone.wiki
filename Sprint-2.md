@@ -1,1 +1,1 @@
-words
+[Sprint 2 Deliverable, Objectives, and Tasks](https://github.com/firelily20/Capstone/wiki/Sprint-2-Deliverable,-Objectives,-and-Tasks)
