@@ -11,4 +11,22 @@ Sprint objectives:
 * Create Ansible Playbook
 * Cleanup OS
 
-### Discrete Tasks: 
+### Discrete Tasks:
+For a general view of assignments use the following link: <br>
+https://github.com/firelily20/Capstone/milestone/4 <br>
+<br>
+For a more in-depth view, please use the links below:  <br>
+Young's Tasks: <br>
+[Docker Compose File](https://github.com/firelily20/Capstone/issues/40) <br>
+[Docker Registration](https://github.com/firelily20/Capstone/issues/41) <br>
+[Network Resources](https://github.com/firelily20/Capstone/issues/44) <br>
+[Implement Automatic VPN](https://github.com/firelily20/Capstone/issues/43) <be>
+[Cleanup OS UI](https://github.com/firelily20/Capstone/issues/42) <be>
+[Setup for Automatic VPN](https://github.com/firelily20/Capstone/issues/26) <br>
+<br>
+Lily's Tasks: <br>
+[Docker Compose File](https://github.com/firelily20/Capstone/issues/40) <br>
+[Docker Registration](https://github.com/firelily20/Capstone/issues/41) <br>
+[Network Resources](https://github.com/firelily20/Capstone/issues/44) <be>
+[Create Ansible Playbook](https://github.com/firelily20/Capstone/issues/64) <be>
+[Finish Docker Research](https://github.com/firelily20/Capstone/issues/69) <br>
