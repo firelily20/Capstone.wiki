@@ -20,13 +20,13 @@ Young's Tasks: <br>
 [Docker Compose File](https://github.com/firelily20/Capstone/issues/40) <br>
 [Docker Registration](https://github.com/firelily20/Capstone/issues/41) <br>
 [Network Resources](https://github.com/firelily20/Capstone/issues/44) <br>
-[Implement Automatic VPN](https://github.com/firelily20/Capstone/issues/43) <be>
-[Cleanup OS UI](https://github.com/firelily20/Capstone/issues/42) <be>
+[Implement Automatic VPN](https://github.com/firelily20/Capstone/issues/43) <br>
+[Cleanup OS UI](https://github.com/firelily20/Capstone/issues/42) <br>
 [Setup for Automatic VPN](https://github.com/firelily20/Capstone/issues/26) <br>
 <br>
 Lily's Tasks: <br>
 [Docker Compose File](https://github.com/firelily20/Capstone/issues/40) <br>
 [Docker Registration](https://github.com/firelily20/Capstone/issues/41) <br>
-[Network Resources](https://github.com/firelily20/Capstone/issues/44) <be>
-[Create Ansible Playbook](https://github.com/firelily20/Capstone/issues/64) <be>
+[Network Resources](https://github.com/firelily20/Capstone/issues/44) <br>
+[Create Ansible Playbook](https://github.com/firelily20/Capstone/issues/64) <br>
 [Finish Docker Research](https://github.com/firelily20/Capstone/issues/69) <br>
