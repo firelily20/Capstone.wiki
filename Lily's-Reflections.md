@@ -41,7 +41,18 @@ Next week, Young and I will meet to figure out Sprint 2. I will also finish the 
 
 ## Sprint 2
 ### Week 1 (2/22/21 - 2/28/21)
+Tasks Completed:
+* Met with Young
+* Planned the Next Sprint
+* Wrote up the Deliverables and Objectives and submitted it
+* With Young, planned what each of us would be doing
+* Finished Docker Research
 
+The main issue I had this week is that Young had fell behind so I spent most of this week waiting on him to finish Sprint 1. 
+
+I continued my research on docker and learned how the networking of docker containers works.
+
+Next week, I will be helping Young with Docker as well as look into the Ansible Playbook. 
 
 ### Week 2 (3/1/21 - 3/7/21) 
 
