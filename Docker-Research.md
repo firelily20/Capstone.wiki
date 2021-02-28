@@ -13,3 +13,10 @@ https://docs.docker.com/compose/environment-variables/
 
 ### Convert ISO to a docker image:
 https://www.techrepublic.com/article/how-to-convert-an-iso-to-a-docker-image/
+
+*** 
+## Added after Sprint 1
+### Networking Containers
+Overview: https://docs.docker.com/network/ \
+Bridging to containers: https://docs.docker.com/engine/tutorials/networkingcontainers/ \
+docker network command: https://docs.docker.com/engine/reference/commandline/network/
