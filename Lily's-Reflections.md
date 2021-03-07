@@ -55,7 +55,17 @@ I continued my research on docker and learned how the networking of docker conta
 Next week, I will be helping Young with Docker as well as look into the Ansible Playbook. 
 
 ### Week 2 (3/1/21 - 3/7/21) 
+Tasks Completed: 
+* Met up with Young
+* Met up with Adam to help decide what to do
+* Fixed up the Sprint Objectives 
+* Fixed up the Sprint Milestone
 
+The main issue we had this week was we noticed that it would be almost impossible to complete the Docker portion of the capstone so we are just doing a write up about docker instead.
+
+I did more research on docker and learned more about it to help make the decision to not actually implement it.
+
+Next week, I will be focusing on doing the Docker Write up and if there is time, starting the Q+A form for feedback.  
 
 ### Week 3 (3/8/21 - 3/14/21)
 
