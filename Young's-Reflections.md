@@ -1,5 +1,5 @@
 ## Sprint 1
-### Week 1 (2/1/21 - 2/7/21) 
+### Week 1 (2/1/21 - 2/7/21)
 Tasks completed:
 * Meeting held with Duane about VPN config file hosting
 * Submitted Sprint Deliverable, Objectives, and Tasks Assignment
@@ -28,13 +28,34 @@ In terms of skills acquired/strengthened, I learned more about different ways to
 For next week, I plan to do more research on packetracer installs and attempt to implement the “Automatic” VPN script. After that, I would look to testing Lily’s methods for converting out image into an ISO.
 
 ### Week 3 (2/15/21 - 2/21/21)
+Tasks completed:
+* Worked on installing more tools
+* Submitted Capstone assignments.
+* More research on "Automatic VPN"
+
+The issues I encountered was that 
+
+In terms of skills acquired/strengthened, 
+
+For next week, 
 
 
 ## Sprint 2
 ### Week 1 (2/22/21 - 2/28/21)
 
+Tasks completed:
+* Worked on installing more tools
+* Submitted Capstone assignments.
+* More research on "Automatic VPN"
 
-### Week 2 (3/1/21 - 3/7/21) 
+The issues I encountered was that 
+
+In terms of skills acquired/strengthened, 
+
+For next week,
+
+### Week 2 (3/1/21 - 3/7/21)
+
 
 
 ### Week 3 (3/8/21 - 3/14/21)
