@@ -1,5 +1,6 @@
 ## Sprint 1
 ### Week 1 (2/1/21 - 2/7/21)
+
 Tasks completed:
 * Meeting held with Duane about VPN config file hosting
 * Submitted Sprint Deliverable, Objectives, and Tasks Assignment
@@ -29,9 +30,6 @@ For next week, I plan to do more research on packetracer installs and attempt to
 
 ### Week 3 (2/15/21 - 2/21/21)
 Tasks completed:
-* Worked on installing more tools
-* Submitted Capstone assignments.
-* More research on "Automatic VPN"
 
 The issues I encountered was that 
 
@@ -44,9 +42,6 @@ For next week,
 ### Week 1 (2/22/21 - 2/28/21)
 
 Tasks completed:
-* Worked on installing more tools
-* Submitted Capstone assignments.
-* More research on "Automatic VPN"
 
 The issues I encountered was that 
 
@@ -55,28 +50,84 @@ In terms of skills acquired/strengthened,
 For next week,
 
 ### Week 2 (3/1/21 - 3/7/21)
+Tasks completed:
+
+The issues I encountered was that 
+
+In terms of skills acquired/strengthened, 
+
+For next week, 
 
 
 
 ### Week 3 (3/8/21 - 3/14/21)
+Tasks completed:
+
+The issues I encountered was that 
+
+In terms of skills acquired/strengthened, 
+
+For next week, 
 
 
 ## Sprint 3
 ### Week 1 (3/15/21 - 3/21/21)
+Tasks completed:
+
+The issues I encountered was that 
+
+In terms of skills acquired/strengthened, 
+
+For next week, 
 
 
 ### Week 2 (3/22/21 - 3/28/21)
+Tasks completed:
+
+The issues I encountered was that 
+
+In terms of skills acquired/strengthened, 
+
+For next week, 
 
 
 ### Week 3 (3/29/21 - 4/4/21)
+Tasks completed:
+
+The issues I encountered was that 
+
+In terms of skills acquired/strengthened, 
+
+For next week, 
 
 
 ## Sprint 4
 ### Week 1 (4/5/21 - 4/11/21)
+Tasks completed:
+
+The issues I encountered was that 
+
+In terms of skills acquired/strengthened, 
+
+For next week, 
 
 
 ### Week 2 (4/12/21 - 4/18/21)
+Tasks completed:
+
+The issues I encountered was that 
+
+In terms of skills acquired/strengthened, 
+
+For next week, 
 
 
 ### Week 3 (4/19/21 - 4/25/21)
+Tasks completed:
+
+The issues I encountered was that 
+
+In terms of skills acquired/strengthened, 
+
+For next week, 
 
