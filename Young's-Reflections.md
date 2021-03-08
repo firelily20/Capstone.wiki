@@ -42,20 +42,21 @@ For next week,
 ### Week 1 (2/22/21 - 2/28/21)
 
 Tasks completed:
+* Met with Lily
 * Submitted Capstone assignments. 
 * Worked on more ISO Research
 * Created Wireguard Script
-* Met with Lily
  
 
-The issues I encountered was that 
+The issue I encountered was that the Wireguard script isn't fully functional yet. There still needs some testing that needs to be done. 
 
-In terms of skills acquired/strengthened, 
+In terms of skills acquired/strengthened, I learned a bit more about NoWire, which is Duane's VPN solution for Wireguard. It incorporates Wireguard into having a secure VPN solution to the Champlain network. I was also finally able to get packettracer to work on the machine. Finds out my proper install was not fully finished. 
 
-For next week,
+For next week, I plan to do some docker research and meet with Lily to see what needs to be done with Docker. I plan to fix up the Wireguard script and possibly implement some ISO research. 
 
 ### Week 2 (3/1/21 - 3/7/21)
 Tasks completed:
+
 
 The issues I encountered was that 
 
