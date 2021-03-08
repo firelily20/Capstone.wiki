@@ -42,6 +42,11 @@ For next week,
 ### Week 1 (2/22/21 - 2/28/21)
 
 Tasks completed:
+* Submitted Capstone assignments. 
+* Worked on more ISO Research
+* Created Wireguard Script
+* Met with Lily
+ 
 
 The issues I encountered was that 
 
