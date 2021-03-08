@@ -31,12 +31,6 @@ For next week, I plan to do more research on packetracer installs and attempt to
 ### Week 3 (2/15/21 - 2/21/21)
 Tasks completed:
 
-The issues I encountered was that 
-
-In terms of skills acquired/strengthened, 
-
-For next week, 
-
 
 ## Sprint 2
 ### Week 1 (2/22/21 - 2/28/21)
@@ -56,6 +50,16 @@ For next week, I plan to do some docker research and meet with Lily to see what 
 
 ### Week 2 (3/1/21 - 3/7/21)
 Tasks completed:
+* Met with Lily
+* Met with Adam
+* Submitted Capstone assignments.
+* Attempted ISO creation
+
+The issue I encountered was that I felt lost in the project. As per our meeting, it felt that the project was becoming too large of a scale and I had lost sight of what we were doing. The ISO creation attempt also failed and I haven't figured out why yet. 
+
+In terms of skills acquired/strengthened, I learned some project management. The meeting with Adam had really shown me that I was just focusing too much on the larger picture and should just focus on the small stuff leading up to it. It was decided that we should just focus on the 3 images we were originally going to do and then make a Docker write-up. 
+
+For next week, I plan to do more ISO creation attempts. After that, work more on the Wireguard script. 
 
 
 The issues I encountered was that 
