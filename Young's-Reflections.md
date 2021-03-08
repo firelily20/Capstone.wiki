@@ -62,14 +62,6 @@ In terms of skills acquired/strengthened, I learned some project management. The
 For next week, I plan to do more ISO creation attempts. After that, work more on the Wireguard script. 
 
 
-The issues I encountered was that 
-
-In terms of skills acquired/strengthened, 
-
-For next week, 
-
-
-
 ### Week 3 (3/8/21 - 3/14/21)
 Tasks completed:
 
