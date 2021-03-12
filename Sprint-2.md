@@ -3,7 +3,8 @@
 [New Sprint 2 Deliverable, Objectives, and Tasks](https://github.com/firelily20/Capstone/wiki/New-Sprint-2-Deliverable,-Objectives,-and-Tasks)
 
 ## Lily's Completed Tasks
-
+* [Finished Docker Research](https://github.com/firelily20/Capstone/wiki/Docker-Research)
+* [Docker Write Up](https://github.com/firelily20/Capstone/wiki/Docker)
 
 ## Young's Completed Tasks
 
