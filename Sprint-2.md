@@ -5,16 +5,17 @@
 ## Lily's Completed Tasks
 * [Finished Docker Research](https://github.com/firelily20/Capstone/wiki/Docker-Research)
 * [Docker Write Up](https://github.com/firelily20/Capstone/wiki/Docker)
-* [ChampOS Q+A Form]()
+* [ChampOS Q+A Form](https://github.com/firelily20/Capstone/wiki/ChampOS-Q-A-Form)
 
 ## Young's Completed Tasks
-
+* 
 
 ## Unfinished Tasks
-
+* 
 
 ## Demos
-
+* [Lily's Demo]()
+* [Young's Demo]()
 
 ## References
 [References Page](https://github.com/firelily20/Capstone/wiki/Reference-Page)
