@@ -68,7 +68,17 @@ I did more research on docker and learned more about it to help make the decisio
 Next week, I will be focusing on doing the Docker Write up and if there is time, starting the Q+A form for feedback.  
 
 ### Week 3 (3/8/21 - 3/14/21)
+Tasks Completed:
+* Met with Young
+* Wrote up the Docker Write Up
+* Created the ChampOS Q+A Form
+* Started to figure out the next Sprint
 
+The main issue I had this week was figuring out how to write the Docker Write up and what questions to add to the Q+A Form.
+
+I learned a little more about Docker so I could do the write up. 
+
+For next week, I will be meeting with Young to make plans for Sprint 3. 
 
 ## Sprint 3
 ### Week 1 (3/15/21 - 3/21/21)
