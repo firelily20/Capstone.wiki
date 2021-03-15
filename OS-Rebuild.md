@@ -14,7 +14,8 @@ Over the winter break, it was found that Linux Mint 20.0 (Ulyana) was found to h
 1. Wireguard
 
 ### Notes: 
-* All of the applications had installed without a hitch.
+* Most of the applications were able to install without any issue.
+* Remmina and Wireguard had errors install, but it seemed to be bad mirrors. A quick update of the mirrors and a reinstall fixed all issues! 
 * There were no major changes from 20.0 to 20.1 that were seen or found to be a big problem
 
 
