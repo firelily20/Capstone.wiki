@@ -3,7 +3,22 @@
 <br>
 (Note 2: All commands are in _italics_.)
 
-#### Installing Pakcet Tracer
-
-
+#### Getting Packet Tracer Installer
+1. Go to www.packettracernetwork.com. 
+2. Go to "Download".
+3. Click on the .deb file of the most recent version. At the time it was (Cisco Packet Tracer 8.0.0.0212)
+4. Login into netcad.com account
+5. Will start downloading the installer
+#### Installing Packet Tracer
+1. Opened up a terminal and navigated to the downloads folder. 
+2. Installed packettarcer - _sudo dpkg -i PacketTracer_800_amd64_build212_final.deb_
+3. Accept EULA
+4. Ran with errors. Looks like a dependency problem.
+5. Looked on google for a solution and used link in the references.
+6. Downloaded more .deb files of dependencies that packettracer needs - <br>
+_wget http://ftp.br.debian.org/debian/pool/main/d/double-conversion/libdouble-conversion1_3.1.0-3_amd64.deb_ <br>
+_wget http://archive.ubuntu.com/ubuntu/pool/main/libj/libjpeg-turbo/libjpeg-turbo8_2.0.3-0ubuntu1_amd64.deb_ <br>
+_wget  http://archive.ubuntu.com/ubuntu/pool/main/libj/libjpeg8-empty/libjpeg8_8c-2ubuntu8_amd64.deb_
 #### Testing Packet Tracer
+#### References
+https://community.cisco.com/t5/network-management/unable-to-install-packettracer-on-ubuntu-20-04/td-p/4074024
