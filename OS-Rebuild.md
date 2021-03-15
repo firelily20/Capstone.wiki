@@ -13,5 +13,10 @@ Over the winter break, it was found that Linux Mint 20.0 (Ulyana) was found to h
 1. Nmap
 1. Wireguard
 
+### Notes: 
+* All of the applications had installed without a hitch.
+* There were no major changes from 20.0 to 20.1 that were seen or found to be a big problem
+
+
  
 
