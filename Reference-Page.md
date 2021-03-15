@@ -26,3 +26,5 @@
 |  | How to create the Docker Compose File |
 | [13](references#13) | [OS to Docker Image](https://www.techrepublic.com/article/how-to-convert-an-iso-to-a-docker-image/) | 
 |  | How to convert the OS to a Docker Image |
+| [14](references#14) | [Shutter Install](https://www.tecmint.com/install-shutter-in-ubuntu/) | 
+|  | How to install Shutter on Linux Mint |
