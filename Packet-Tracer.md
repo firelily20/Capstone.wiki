@@ -6,4 +6,4 @@
 #### Installing Pakcet Tracer
 
 
-#### Testing Packett Tracer
+#### Testing Packet Tracer
