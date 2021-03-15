@@ -11,5 +11,9 @@
 4. Update the repositories - _sudo apt update_
 5. Install Google Chrome - _sudo apt install -y google-chrome-stable_
 
-
 #### Testing Google Chrome
+1. Launch Google Chrome - _google-chrome_ or Look for it in the application list
+2. Google Chrome came up with no issue!
+3. Was able to browse the internet without any issue and had no crashes. 
+#### References
+https://linuxhint.com/install_google_chrome_linux_mint-2/
