@@ -71,7 +71,7 @@ Tasks completed:
 
 The issue I encountered was that many ISO creations failed. Luckily, I have 2 new tools to try! Many of the creations failed due to it being not bootable anymore. I had attempted to make links for the network shares, but that failed also. Also, some personal issues set me back a little. 
 
-In terms of skills acquired/strengthened, I was able to gain a much better understanding of ISO's. I was able to understand a few of the errors I was getting and was able to fix a few of them.I also learned to make desktop shortcuts in Linux. 
+In terms of skills acquired/strengthened, I was able to gain a much better understanding of ISO's. I was able to understand a few of the errors I was getting and was able to fix a few of them. I also learned to make desktop shortcuts in Linux. 
 
 For next week, I plan to finish ISO creation and have network resources linked. Although, this might as be a stretch due to CCDC. 
 
