@@ -8,7 +8,7 @@
 1. No errors with install
 
 #### Testing Okular
-1. Launching Okular - _sudo okular_ or look it up in applications
+1. Launching Okular - _sudo okular_ or Look it up in applications
 2. Okular launched successfully.
 3. Transferred a random pdf to Linux VM and was able to open it with Okular!
 
