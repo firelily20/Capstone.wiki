@@ -2,7 +2,7 @@ This section is a hub to the new tools that we installed on the image since last
 ## Why more tools?!?!
 We found that the tools list we had last semester was a bit lacking. We had decided that we need to add more to make the OS more student friendly. 
 ### New Tools To Install
-1. [Packet Tracer] (https://github.com/firelily20/Capstone/wiki/Tool-Research-and-Implementation/_edit)
+1. [Packet Tracer] (https://github.com/firelily20/Capstone/wiki/Tool-Research-and-Implementation/_edit) <br>
 While this was on the list last semester, it was found not to have trouble installing. Luckily, we were able to able to figure it out this semester. 
 Okular <br>
 Okular is a pdf reader and was requested by professors so students can open and view pdf documents. 
