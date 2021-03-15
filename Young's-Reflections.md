@@ -29,7 +29,6 @@ In terms of skills acquired/strengthened, I learned more about different ways to
 For next week, I plan to do more research on packetracer installs and attempt to implement the “Automatic” VPN script. After that, I would look to testing Lily’s methods for converting out image into an ISO.
 
 ### Week 3 (2/15/21 - 2/21/21)
-Tasks completed:
 
 
 ## Sprint 2
