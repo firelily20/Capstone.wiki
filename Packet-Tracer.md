@@ -19,6 +19,7 @@
 _wget http://ftp.br.debian.org/debian/pool/main/d/double-conversion/libdouble-conversion1_3.1.0-3_amd64.deb_ <br>
 _wget http://archive.ubuntu.com/ubuntu/pool/main/libj/libjpeg-turbo/libjpeg-turbo8_2.0.3-0ubuntu1_amd64.deb_ <br>
 _wget  http://archive.ubuntu.com/ubuntu/pool/main/libj/libjpeg8-empty/libjpeg8_8c-2ubuntu8_amd64.deb_
+7. Added execute permissions to .deb files - _sudo chmod +x libdouble-conversion1_3.1.0-3_amd64.deb libjpeg-turbo8_2.0.3-0ubuntu1_amd64.deb libjpeg8_8c-2ubuntu8_amd64.deb PacketTracer_800_amd64_build212_final.deb_
 #### Testing Packet Tracer
 #### References
 https://community.cisco.com/t5/network-management/unable-to-install-packettracer-on-ubuntu-20-04/td-p/4074024
