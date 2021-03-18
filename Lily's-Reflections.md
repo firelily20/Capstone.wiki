@@ -82,7 +82,17 @@ For next week, I will be meeting with Young to make plans for Sprint 3.
 
 ## Sprint 3
 ### Week 1 (3/15/21 - 3/21/21)
+Tasks Completed:
+* Met with Young to plan Sprint 3 
+* Fixed up the Github to allow for Sprint 3 objectives
+* Created a Sprint 3 Wiki 
+* Created and Submitted the Sprint 3 Deliverable, Objectives, and Tasks
 
+The main issue I had this week was the lack of time to work on Capstone. With NECCDC this weekend, we were doing a lot of prep for it and I did not have much time for capstone.
+
+I didn't learn much this week for capstone. I did a lot of planning but NECCDC took priority over Capstone this week.
+
+For next week, we will be creating and troubleshooting ISOs and by the end of next week we are planning to send it out to everyone. 
 
 ### Week 2 (3/22/21 - 3/28/21)
 
