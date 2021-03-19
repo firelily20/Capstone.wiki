@@ -12,12 +12,9 @@ For a general view of assignments use the following link: <br>
 https://github.com/firelily20/Capstone/milestone/5 <br>
 <br>
 For a more in-depth view, please use the links below:  <br>
-Young's Tasks: <br>
+Team Tasks: <br>
 [Create ISO's](https://github.com/firelily20/Capstone/issues/71) <br>
 [Test ISO's](https://github.com/firelily20/Capstone/issues/72) <br>
 [Cleanup OS UI](https://github.com/firelily20/Capstone/issues/42) <br>
 [Setup for Automatic VPN](https://github.com/firelily20/Capstone/issues/26) <br>
-<br>
-Lily's Tasks: <br>
 [Provide Access to Professors](https://github.com/firelily20/Capstone/issues/44) <br>
-[Test ISO's](https://github.com/firelily20/Capstone/issues/69) <br>
