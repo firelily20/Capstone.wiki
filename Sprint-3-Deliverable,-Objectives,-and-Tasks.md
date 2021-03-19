@@ -13,13 +13,11 @@ https://github.com/firelily20/Capstone/milestone/5 <br>
 <br>
 For a more in-depth view, please use the links below:  <br>
 Young's Tasks: <br>
-[Network Resources](https://github.com/firelily20/Capstone/issues/44) <br>
-[Implement Automatic VPN](https://github.com/firelily20/Capstone/issues/43) <br>
+[Create ISO's](https://github.com/firelily20/Capstone/issues/71) <br>
+[Test ISO's](https://github.com/firelily20/Capstone/issues/72) <br>
 [Cleanup OS UI](https://github.com/firelily20/Capstone/issues/42) <br>
 [Setup for Automatic VPN](https://github.com/firelily20/Capstone/issues/26) <br>
 <br>
 Lily's Tasks: <br>
-[Network Resources](https://github.com/firelily20/Capstone/issues/44) <br>
-[Finish Docker Research](https://github.com/firelily20/Capstone/issues/69) <br>
-[Make Google Form](https://github.com/firelily20/Capstone/issues/53) <br>
-[Docker Write Up](https://github.com/firelily20/Capstone/issues/70) <br>
+[Provide Access to Professors](https://github.com/firelily20/Capstone/issues/44) <br>
+[Test ISO's](https://github.com/firelily20/Capstone/issues/69) <br>
