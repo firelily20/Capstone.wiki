@@ -7,7 +7,7 @@
 1. Install Python3 on Linux Mint - _sudo apt install python3_ <br>
 This is typically installed by default, but we made sure of this by running the command. This command in itself is used to install python on the machine so that it can be used on the terminal.
 
-2. Install Python3 IDLE on Linux Mint - _sudo apt install idle3_
+2. Install Python3 IDLE on Linux Mint - _sudo apt install idle3_ <br>
 This is Python's default and open source IDE environment. It's very lackluster compared to the others, but it simplistic and can be used as an alternative to the terminal version. 
 
 #### Testing Python Environment.
