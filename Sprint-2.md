@@ -8,9 +8,9 @@
 * [ChampOS Q+A Form](https://github.com/firelily20/Capstone/wiki/ChampOS-Q-A-Form)
 
 ## Young's Completed Tasks
-* [Automatic VPN Implementation](https://github.com/firelily20/Capstone/wiki/Docker-Research)
-* [Network Reources](https://github.com/firelily20/Capstone/wiki/Docker-Research)
-* [ISO Creation Attempts](https://github.com/firelily20/Capstone/wiki/Docker-Research)
+* [Automatic VPN Implementation](https://github.com/firelily20/Capstone/wiki/Automatic-VPN-Reserach)
+* [Network Reources](https://github.com/firelily20/Capstone/wiki/Network-Resources)
+* [ISO Creation Attempts](https://github.com/firelily20/Capstone/wiki/ISO-Creation-Attempts)
 
 ## Unfinished Tasks
 * ISO Creation
