@@ -79,22 +79,28 @@ For next week, I plan to finish ISO creation and have network resources linked. 
 ## Sprint 3
 ### Week 1 (3/15/21 - 3/21/21)
 Tasks completed:
+* Met with Lily
+* Submitted Capstone assignments.
+* Research for Network Resources
+* ISO Creations Attempts 
 
-The issues I encountered was that 
+The issue I encountered was that there was not a lot of time for me to work on stuff. This was a CCDC week and I had decided to not work too much on capstone this week. I did try a few iso attempts and they semi-worked. One was able to boot while the other just had a corrupted file somewhere. 
 
-In terms of skills acquired/strengthened, 
+In terms of skills acquired/strengthened, I was learned a bit more about ISO creation. I think by next week I can have a working test VM. This VM will come with all the preinstalled tools and allow for a VPN connection. Due to CCDC, I shortened the workload. 
 
-For next week, 
+For next week I plan to create more ISO and connect with Duane about bringing up a nowire server to allow the VPN to work.
 
 
 ### Week 2 (3/22/21 - 3/28/21)
 Tasks completed:
+* Met with Lily
+* Submitted Capstone assignments.
+* Successful ISO Creation! 
+The issues I encountered were my initial ISO creation failed due to a corrupted file. After a bit of troubleshooting, it was found that I was actually using a bad base ISO. After redownloading, the ISO started to work. 
 
-The issues I encountered was that 
+In terms of skills acquired/strengthened, I was able to successfully create an ISO that includes the pre-installed tools. There was a lot of troubleshooting involved, but it was finally done! I learned a lot about making custom ISO's and strengthened my troubleshooting. 
 
-In terms of skills acquired/strengthened, 
-
-For next week, 
+For next week I plan to send out a test IDO for professors to try and use. There were a few other programs that I am looking to also install. 
 
 
 ### Week 3 (3/29/21 - 4/4/21)
