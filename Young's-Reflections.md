@@ -95,7 +95,8 @@ For next week I plan to create more ISO and connect with Duane about bringing up
 Tasks completed:
 * Met with Lily
 * Submitted Capstone assignments.
-* Successful ISO Creation! 
+* Successful ISO Creation!
+ 
 The issues I encountered were my initial ISO creation failed due to a corrupted file. After a bit of troubleshooting, it was found that I was actually using a bad base ISO. After redownloading, the ISO started to work. 
 
 In terms of skills acquired/strengthened, I was able to successfully create an ISO that includes the pre-installed tools. There was a lot of troubleshooting involved, but it was finally done! I learned a lot about making custom ISO's and strengthened my troubleshooting. 
