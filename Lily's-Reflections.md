@@ -95,7 +95,17 @@ I didn't learn much this week for capstone. I did a lot of planning but NECCDC t
 For next week, we will be creating and troubleshooting ISOs and by the end of next week we are planning to send it out to everyone. 
 
 ### Week 2 (3/22/21 - 3/28/21)
+Tasks Completed:
+* Met with Young
+* Tested ISO process to prove it can work
+* Met with Adam (Moving the report to a week later)
+* Planned the next week
 
+The problems I came across were the VPN and timing of NECCDC. The VPN kept having issues and we are hoping to get those resolved soon. The timing of NECCDC took over the first week of this sprint so we push back the report for this sprint a week.
+
+I learned about creating ISOs and setting them up to be live boot and installed VMs.
+
+For next week, we are planning to send out the ISO with the Q+A form early in the week to give professors time to look it over.
 
 ### Week 3 (3/29/21 - 4/4/21)
 
