@@ -108,14 +108,24 @@ I learned about creating ISOs and setting them up to be live boot and installed 
 For next week, we are planning to send out the ISO with the Q+A form early in the week to give professors time to look it over.
 
 ### Week 3 (3/29/21 - 4/4/21)
+Tasks Completed:
+* Met with Young
+* Tested the ISO he created (multiple times)
+* Wrote up the Walkthrough for setting up ChampOS
+* Sent out the email to professors so they can test ChampOS and give us feedback
+
+The problems I had were senioritis. It is becoming harder to get things done and I am ready for this semester to be over. 
+
+I learned the process for setting up ChampOS so that I could create a walkthrough so the professors could copy it. 
+
+For next week, we will be looking at the feedback we are getting, write the report for sprint 3, and make plans for sprint 4.
+
+### Week 4 (4/5/21 - 4/11/21)
 
 
 ## Sprint 4
-### Week 1 (4/5/21 - 4/11/21)
+### Week 1 (4/12/21 - 4/18/21)
 
 
-### Week 2 (4/12/21 - 4/18/21)
-
-
-### Week 3 (4/19/21 - 4/25/21)
+### Week 2 (4/19/21 - 4/25/21)
 
