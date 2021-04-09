@@ -13,7 +13,7 @@
 * [ISO Creation Attempts](https://github.com/firelily20/Capstone/wiki/ISO-Creation-Attempts)
 
 ## Unfinished Tasks
-* ISO Creation
+* Full ISO Creation
 
 ## Demos
 * [Lily's Demo](https://drive.google.com/file/d/1Vk7a5h7Pug3G2107cCpJDduze_t2CTn-/view)
