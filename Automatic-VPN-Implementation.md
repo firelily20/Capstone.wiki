@@ -11,3 +11,10 @@ It was decided that a VPN that could be directly connected to cyber.local was ma
 3. Moved ISO file to the /etc/skel/Desktop folder. (/etc/skel Directory signifies files that will be copied to new users)
 4. Created README File for students to follow. 
 
+### How It Should Work
+1. Students install/live boot Linux Mint
+2. Run the Nowire client script to install the VPN configurations
+3. After installation, it should automatically request student credentials
+4. After authentication, it will pull the user's configurations to the computer and connect them to the VPN Server. 
+
+
