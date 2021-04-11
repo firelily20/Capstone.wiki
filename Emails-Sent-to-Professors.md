@@ -13,6 +13,7 @@ If you come across any problems or have any concerns that could not be filled in
 Thank you so much, \
 Lily
 
+Note: the ISO was attached to this email so it could be downloaded and tested.
 
 ## Reminder Email sent:
 Hey All,
