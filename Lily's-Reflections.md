@@ -121,7 +121,19 @@ I learned the process for setting up ChampOS so that I could create a walkthroug
 For next week, we will be looking at the feedback we are getting, write the report for sprint 3, and make plans for sprint 4.
 
 ### Week 4 (4/5/21 - 4/11/21)
+Tasks Completed: 
+* Looked over the feedback
+* Wrote and sent a reminder email to the professors
+* Met with Young to go over the Feedback and plan Sprint 4
+* Fixed up Kanban 
+* Fixed up Sprint 3 Wiki
+* Created and Submitted the Sprint 3 Demo with the Sprint 3 Wiki
 
+The main problem we had was getting professors to respond and give feedback. We knew it was going to be a problem which is why we wanted to send it out as fast as possible.
+
+I didn't learn to much this week as I spent most of the week waiting for feedback and planning Sprint 4.
+
+Next week, I will be creating different write ups about the future of ChampOS and planning what could be added in the sprint and what needs to be added later. 
 
 ## Sprint 4
 ### Week 1 (4/12/21 - 4/18/21)
