@@ -3,7 +3,7 @@
 
 ## Lily's Completed Tasks
 * Testing ISO
-* Provide ISO Access to Professors
+* [Provide ISO Access to Professors](https://github.com/firelily20/Capstone/wiki/Emails-Sent-to-Professors)
 * [Walkthrough Creation](https://docs.google.com/document/d/1LqHJkW1mfHD72KAQYAnr3Jq0Z6tGGoOz-3Pn_J8Tc3k/edit?usp=sharing)
 
 ## Young's Completed Tasks
