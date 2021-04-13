@@ -9,6 +9,6 @@ The 3 shares are:
 A few classes have their students grab resources from these shares, so it was decided that it would be best to see if we could make them available to the students using ChampOS. 
 ### Connecting to Network Shares in ChampOS.
 _With a working VPN, theoretically, students should be able to connect to the network shares._ <br>
-**Students will need to connect to each share individually. These steps will also be in a read me on the desktop.** <br>
+**Students will need to connect to each share individually. These steps will also be in a README file on the desktop.** <br>
 Below is a list of steps to connect to ONE network share: 
 
