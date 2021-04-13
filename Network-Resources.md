@@ -10,5 +10,11 @@ A few classes have their students grab resources from these shares, so it was de
 ### Connecting to Network Shares in ChampOS.
 _With a working VPN, theoretically, students should be able to connect to the network shares._ <br>
 **Students will need to connect to each share individually. These steps will also be in a README file on the desktop.** <br>
-Below is a list of steps to connect to ONE network share: 
+Below is a list of steps to connect to ONE network share:
+
+### Notes
+* Had to connect via IP. Wasn't able to connect to the shares with just the hostname. Attempted to point DNS servers didn't work. 
+* Found two different possible methods to mount the share. (Mount Commmad with CIFS tools or File Explorer)
+* Ran into permission issues with the mount command. 
+* File explorer worked and is easier for students. 
 
