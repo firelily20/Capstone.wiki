@@ -1,4 +1,4 @@
-This page will explain the reason for including network resources and how it was accomplished. 
+_This page will explain the reason for including network resources and how it was accomplished in ChampOS._ 
 ### Cyber.Local Resources
 Cyber.Local has 3 network shares that students can get access to as long as they are on the network. <br>
 The 3 shares are: 
@@ -7,4 +7,6 @@ The 3 shares are:
 3. SOFTWARE - Installation files of various applications that students can use for classes
 A few classes have their students grab resources from these shares, so it was decided that it would be best to see if we could make them available to the students using ChampOS. 
 ### Connecting to Network Shares in ChampOS.
+**With a working VPN, theoretically, students should be able to connect to the network shares.** <br>
+Below is a list of steps to connect to ONE network share: 
 
