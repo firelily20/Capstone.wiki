@@ -4,7 +4,8 @@ Cyber.Local has 3 network shares that students can get access to as long as they
 The 3 shares are: 
 1. VMS - Pre created VM's for students 
 2. ISOS - ISOS of various OS's to allow students to create virtual machines
-3. SOFTWARE - Installation files of various applications that students can use for classes
+3. SOFTWARE - Installation files of various applications that students can use for classes <br>
+
 A few classes have their students grab resources from these shares, so it was decided that it would be best to see if we could make them available to the students using ChampOS. 
 ### Connecting to Network Shares in ChampOS.
 **With a working VPN, theoretically, students should be able to connect to the network shares.** <br>
