@@ -131,13 +131,23 @@ Tasks Completed:
 
 The main problem we had was getting professors to respond and give feedback. We knew it was going to be a problem which is why we wanted to send it out as fast as possible.
 
-I didn't learn to much this week as I spent most of the week waiting for feedback and planning Sprint 4.
+I didn't learn too much this week as I spent most of the week waiting for feedback and planning Sprint 4.
 
 Next week, I will be creating different write ups about the future of ChampOS and planning what could be added in the sprint and what needs to be added later. 
 
 ## Sprint 4
 ### Week 1 (4/12/21 - 4/18/21)
+Tasks Completed:
+* Met with Adam 
+* Discussed Capstone Night with Adam
+* Discussed Feedback and Sprint 3 with Adam
+* Met with Young to discuss next week
 
+The problems I had this week were that I got the vaccine this week. I also wanted to wait to do too much as I wanted to give the professors more time to give feedback as that will shape the write ups. 
+
+I didn't learn much this week as I was providing time to professors while also allowing myself to deal with any after affects from the vaccine. 
+
+Next week, I will be doing the write ups using the feedback provided from the professors.
 
 ### Week 2 (4/19/21 - 4/25/21)
 
