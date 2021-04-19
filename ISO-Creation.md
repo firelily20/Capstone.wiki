@@ -5,3 +5,16 @@ It was decided that the tool to use was Cubic, while the backup tool would be IS
 
 ## Installing Cubic: 
 I had installed Cubic using the following guide: (https://www.linuxuprising.com/2018/07/how-to-customize-ubuntu-or-linux-mint.html)
+1. Adding the Cubic repository - _sudo add-apt-repository ppa:cubic-wizard/release_
+2. Update the system. - _sudo apt update_
+3. Install Cubic - _sudo apt install cubic_
+4. Launch Cubic via GUI (Lookup Cubic in search) / Launch Cubic via terminal (_sudo cubic_)
+
+## Creating ISO
+1. Opened up Linux ISO image
+2. Set the name of our new ISO to "champos.iso"
+3. Create a new object
+4. Edit the ISO using the chroot environment terminal.
+> This terminal is like any other terminal. 
+> Allows us to use the internet connection from the local VM as a way to install packages and run commands.
+5. 
