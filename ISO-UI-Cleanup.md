@@ -11,4 +11,6 @@ _This page will explain all of the processes used to clean up/edit the user inte
 1. Get to the chroot terminal. 
 2. Depending on the application there are different steps. 
 > **Basic Install Application** <br>
-> Follow the steps 
+> Follow the steps from the application install page on our GitHub. <br>
+> Most of the time a simple install command will work - _sudo apt-get install -y [applciation name]_ <br>
+> if you need to add a repository - _sudo add-apt-repository [repository name]_ <br>
