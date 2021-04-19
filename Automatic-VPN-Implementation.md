@@ -16,4 +16,16 @@ It was decided that a VPN that could be directly connected to cyber.local was ma
 3. After installation, it should automatically request student credentials
 4. After authentication, it will pull the user's configurations to the computer and connect them to the VPN Server. 
 
+### Instructions added in README
+#### VPN #### <br>
+The VPN selcted for this project was NoWire. Created by our very own Professor Duane Dunston!
+
+Setup the VPN configurations: <br>
+> 1. Open Up terminal
+> 2. Navigate to the Desktop
+> 3. Run "sudo ./client-nowire.bash -i"
+> 4. Input cyber.local credentials without a domain prefix (Example: harry.potter)  
+> 5. Let the installer run and it should return back with "VPN is up".
+> 6. To find more capabilities for this script, run "sudo ./client-nowire.bash"
+
 
