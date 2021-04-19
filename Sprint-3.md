@@ -2,7 +2,7 @@
 [Deliverable, Objectives, and Tasks](https://github.com/firelily20/Capstone/wiki/Sprint-3-Deliverable,-Objectives,-and-Tasks)
 
 ## Lily's Completed Tasks
-* Testing ISO
+* [Testing ISO](https://github.com/firelily20/Capstone/wiki/Testing-ISO)
 * [Provide ISO Access to Professors](https://github.com/firelily20/Capstone/wiki/Emails-Sent-to-Professors)
 * [Walkthrough Creation](https://docs.google.com/document/d/1LqHJkW1mfHD72KAQYAnr3Jq0Z6tGGoOz-3Pn_J8Tc3k/edit?usp=sharing)
 
