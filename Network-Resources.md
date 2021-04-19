@@ -10,7 +10,21 @@ A few classes have their students grab resources from these shares, so it was de
 ### Connecting to Network Shares in ChampOS.
 _With a working VPN, theoretically, students should be able to connect to the network shares._ <br>
 **Students will need to connect to each share individually. These steps will also be in a README file on the desktop.** <br>
+<br>
 Below is a list of steps to connect to ONE network share:
+#### NETWORK SHARES ####
+The cyber.local network has various network shares that students can utilize.
+1. Navigate to the file explorer
+2. Click on "File"
+3. Select "Connect to Server..."
+4. Input the following: 
+    Server: 192.168.4.13
+    Type: Windows Share
+    Share: (blank)
+    Folder: (Choose one of the following: ISOS or Software or VMS)
+    Domain Name: cyber.local
+    User name: (cyber.local username) (Example: harry.potter)
+    Password: (cyber.local password
 
 ### Notes
 * Had to connect via IP. Wasn't able to connect to the shares with just the hostname. Attempted to point DNS servers didn't work. 
