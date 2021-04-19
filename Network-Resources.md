@@ -18,13 +18,13 @@ The cyber.local network has various network shares that students can utilize.
 2. Click on "File"
 3. Select "Connect to Server..."
 4. Input the following: <br>
->     Server: 192.168.4.13 <br>
->     Type: Windows Share <br>
->     Share: (blank) <br>
->     Folder: (Choose one of the following: ISOS or Software or VMS) <br>
->     Domain Name: cyber.local <br>
->     User name: (cyber.local username) (Example: harry.potter) <br>
->     Password: (cyber.local password <br>
+>     Server: 192.168.4.13
+>     Type: Windows Share 
+>     Share: (blank) 
+>     Folder: (Choose one of the following: ISOS or Software or VMS) 
+>     Domain Name: cyber.local
+>     User name: (cyber.local username) (Example: harry.potter) 
+>     Password: (cyber.local password 
 
 ### Notes
 * Had to connect via IP. Wasn't able to connect to the shares with just the hostname. Attempted to point DNS servers didn't work. 
