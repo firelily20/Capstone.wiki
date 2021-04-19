@@ -7,9 +7,9 @@
 * [Walkthrough Creation](https://docs.google.com/document/d/1LqHJkW1mfHD72KAQYAnr3Jq0Z6tGGoOz-3Pn_J8Tc3k/edit?usp=sharing)
 
 ## Young's Completed Tasks
-* ISO Creation
-* Testing ISO
-* ISO UI Cleanup
+* [ISO Creation](https://github.com/firelily20/Capstone/wiki/ISO-Creation)
+* [Testing ISO](https://github.com/firelily20/Capstone/wiki/Testing-ISO)
+* [ISO UI Cleanup](https://github.com/firelily20/Capstone/wiki/ISO-UI-Cleanup)
 
 ## Unfinished Tasks
 * None :)
