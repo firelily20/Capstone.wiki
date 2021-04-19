@@ -17,7 +17,7 @@ The cyber.local network has various network shares that students can utilize.
 1. Navigate to the file explorer
 2. Click on "File"
 3. Select "Connect to Server..."
-4. Input the following: 
+4. Input the following: <br>
     Server: 192.168.4.13
     Type: Windows Share
     Share: (blank)
