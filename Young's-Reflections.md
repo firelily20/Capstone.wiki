@@ -106,16 +106,36 @@ For next week I plan to send out a test IDO for professors to try and use. There
 
 ### Week 3 (3/29/21 - 4/4/21)
 Tasks completed:
+* Met with Lily
+* Submitted Capstone assignments.
+* Edited ISO
+* ISO Sent Out To Professors
+* Test ISO
+ 
+The issues I encountered that a few of my attempts to edit the ISO had caused it to not work. ISO's are very delicate and every change needs to be documented to make sure things can be reversed.
 
-The issues I encountered was that 
+In terms of skills acquired/strengthened, I was able to understand more of how a Linux ISO works. ISO installs are typically all automated and you don't know what is happening during the install. This week has shed some light on that process. 
 
-In terms of skills acquired/strengthened, 
+For next week I plan to read the feedback from the professors and make plans for adjustments.
 
-For next week, 
 
+
+### Week 4 (4/5/21 - 4/11/21)
+Tasks completed:
+* Met with Lily
+* Submitted Capstone assignments.
+* Edited ISO
+* ISO UI Cleanup
+* Read the Professor feedback
+
+The issue I encountered was that some desktop icons I created were broken. I also had trouble finding one for Packet Tracer. My solution was to create working on the host Linux VM and transfer them to the ISO.
+
+Again, like last week, the skills acquired/strengthened for this week was a better understanding of how Linux ISO's works. I learned about the "/etc/skel" folder for Linux ISO's also. It is the folder that you can put stuff in so that whenever a new user is created, all of the stuff within the folder will be copied to their desktop. 
+
+For next week I plan to try and implement some professor feedback and more tetsing. 
 
 ## Sprint 4
-### Week 1 (4/5/21 - 4/11/21)
+### Week 1 (4/12/21 - 4/18/21)
 Tasks completed:
 
 The issues I encountered was that 
@@ -125,17 +145,7 @@ In terms of skills acquired/strengthened,
 For next week, 
 
 
-### Week 2 (4/12/21 - 4/18/21)
-Tasks completed:
-
-The issues I encountered was that 
-
-In terms of skills acquired/strengthened, 
-
-For next week, 
-
-
-### Week 3 (4/19/21 - 4/25/21)
+### Week 2 (4/19/21 - 4/25/21)
 Tasks completed:
 
 The issues I encountered was that 
