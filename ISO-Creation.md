@@ -17,4 +17,7 @@ I had installed Cubic using the following guide: (https://www.linuxuprising.com/
 4. Edit the ISO using the chroot environment terminal.
 > This terminal is like any other terminal. 
 > Allows us to use the internet connection from the local VM as a way to install packages and run commands.
-5. 
+5. When you are done editing the ISO, select the default kernel. 
+6. Select which packages you wish to not have installed. 
+7. Click Next
+8. ISO generation should start.
