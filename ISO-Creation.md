@@ -21,3 +21,4 @@ I had installed Cubic using the following guide: (https://www.linuxuprising.com/
 6. Select which packages you wish to not have installed. 
 7. Click Next
 8. ISO generation should start.
+9. After it finishes, copy the ISO from the VM to your host machine. 
