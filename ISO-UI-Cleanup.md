@@ -28,4 +28,5 @@ _This page will explain all of the processes used to clean up/edit the user inte
 4. Copy over the Dekstop Icons from the host Linux VM to the folder. 
 
 ## Notes: 
+* Some Desktop Icons needed to be given the execute permissions - _sudo chmod u+x [file]_
 
