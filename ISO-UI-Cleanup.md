@@ -27,6 +27,12 @@ _This page will explain all of the processes used to clean up/edit the user inte
 3. Navigate to the new folder. 
 4. Copy over the Dekstop Icons from the host Linux VM to the folder. 
 
+## Adding Custom Files To The Desktop
+1. Collect all of the file into one folder on the host Linux VM
+2. Navigate to the "/etc/skel" folder in the Cubic terminal.
+4. Copy over the files from the host Linux VM to the folder. 
+
 ## Notes: 
+* The "/etc/skel" folder is not created by default. Anything in this folder will be added to the desktop of all new users.
 * Some Desktop Icons needed to be given the execute permissions - _sudo chmod u+x [file]_
 
