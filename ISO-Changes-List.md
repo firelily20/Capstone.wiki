@@ -13,6 +13,13 @@ _This page will list all of the changes to each iteration of the ISO that I have
 * Notepadqq
 * Nmap
 ### Iteration 3
+1. Copied .deb files to the "/tmp/files" folder.
+2. Installed the .deb files. The following are the applications that require the .deb file install method:
+* Google Chrome
+* Packet Tracer
 ### Iteration 4
+1. Changed the OS background 
 ### Iteration 5
+1. Added the Dekstop Icons
 ### Iteration 6
+1. Added the VPN and README file to the desktop
