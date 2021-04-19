@@ -12,5 +12,12 @@ _This page will explain all of the processes used to clean up/edit the user inte
 2. Depending on the application there are different steps. 
 > **Basic Install Application** <br>
 > Follow the steps from the application install page on our GitHub. <br>
-> Most of the time a simple install command will work - _sudo apt-get install -y [applciation name]_ <br>
-> if you need to add a repository - _sudo add-apt-repository [repository name]_ <br>
+> 1. Most of the time a simple install command will work - _sudo apt-get install -y [applciation name]_ <br>
+> 2. If you need to add a repository - _sudo add-apt-repository [repository name]_ <br>
+<br>
+> **Install Application that has a .deb file** <br>
+> 1. Create a new folder within the chroot enviroment _sudo mkdir [folder name]_. IO chosoe "/tmp/files"
+> 2. Copy files over to the Linux VM
+> 3. Copy files to the new directory by draging the files over the Cubic terminal <br>
+> 4. 
+
