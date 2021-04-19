@@ -14,6 +14,8 @@ _This page will explain all of the processes used to clean up/edit the user inte
 > Follow the steps from the application install page on our GitHub. <br>
 > 1. Most of the time a simple install command will work - _sudo apt-get install -y [applciation name]_ <br>
 > 2. If you need to add a repository - _sudo add-apt-repository [repository name]_ <br>
+
+<br>
 <br>
 > **Install Application that has a .deb file** <br>
 > 1. Create a new folder within the chroot enviroment _sudo mkdir [folder name]_. IO chosoe "/tmp/files"
