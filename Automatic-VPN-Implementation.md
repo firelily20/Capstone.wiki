@@ -17,7 +17,6 @@ It was decided that a VPN that could be directly connected to cyber.local was ma
 4. After authentication, it will pull the user's configurations to the computer and connect them to the VPN Server. 
 
 ### Instructions added in README
-#### VPN #### <br>
 The VPN selcted for this project was NoWire. Created by our very own Professor Duane Dunston!
 
 Setup the VPN configurations: <br>
