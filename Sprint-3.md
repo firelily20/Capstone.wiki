@@ -10,7 +10,7 @@
 * [ISO Creation](https://github.com/firelily20/Capstone/wiki/ISO-Creation)
 * [Testing ISO](https://github.com/firelily20/Capstone/wiki/Testing-ISO)
 * [ISO UI Cleanup](https://github.com/firelily20/Capstone/wiki/ISO-UI-Cleanup)
-* [ISO Chnages List](https://github.com/firelily20/Capstone/wiki/ISO-Changes-List)
+* [ISO Changes List](https://github.com/firelily20/Capstone/wiki/ISO-Changes-List)
 
 ## Unfinished Tasks
 * None :)
