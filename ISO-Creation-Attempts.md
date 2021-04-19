@@ -12,7 +12,8 @@ Installed Clonezilla on to a Linux VM.
 2. Add Tuxboot repository - _sudo apt-add-repository ppa:thomas.tsai/ubuntu-tuxboot_
 3. Update system - _sudo apt-get update_
 4. Installing Tuxboot - _sudo apt-get install tuxboot_
-5. Attempted to run Clonezilla. 
+5. Attempted to run Clonezilla.
+
 Notes:
 * Clonezilla did not start initially. 
 * After re-running the install steps, Zlonezilal worked. 
