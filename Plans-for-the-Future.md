@@ -1,4 +1,4 @@
-Below is a list of ways ChampOS can be improved, some need to be done before it is implemented. These suggestions are derived from us, Lily and Young, as well as from the Q+A with the CNCS professors. 
+Below is a list of ways ChampOS can be improved, some need to be done before it is implemented. These suggestions are derived from us, Lily and Young, as well as from the [Q+A with the CNCS professors](https://docs.google.com/spreadsheets/d/1YeRSu6Cb_p-ourQ_ZHJKykZoLSmNw22HksJ_CH57iXM/edit?usp=sharing). 
 
 ## Things that need to be added before ChampOS is used
 ### Any Licensed Software
