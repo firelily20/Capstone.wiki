@@ -2,8 +2,8 @@ Below is a list of ways ChampOS can be improved, some need to be done before it 
 
 ## Things that need to be added before ChampOS is used
 ### Any Licensed Software
-We suggest using an Ansible Playbook to install any licensed software that is wanted. The most requested to our knowledge is VMWare. Below is a list of licensed software to implement with the playbook.
-* VMWare
+We suggest using an Ansible Playbook to install any licensed software that is wanted. The most requested to our knowledge is VMWare. 
+
 ### 
 
 ## Ways ChampOS can grow
