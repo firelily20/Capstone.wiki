@@ -8,4 +8,4 @@ Since I can't give access to everyone to the Q+A responses in the Google Form, I
 Right now, the github is private. I plan to switch it to public after I set it up so it reflects the project rather than the sprints/class. 
 
 ### Access to the ISO/ChampOS
-While this still needs to be tested, I should be able to zip the ISO 
+Once the ISOs are downloaded to the Google Drive, a share link can be created. I made sure that only Champlain College people can access it. [Here](https://drive.google.com/file/d/1jWG0ds_gja7-DuR1MIsMrPo3rzydsTpZ/view?usp=sharing) is the ChampOS ISO that was sent for the Q+A. We will create another one that is on the home page of the github once the ChampOS is completed. 
