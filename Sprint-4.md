@@ -4,7 +4,6 @@
 ## Lily's Completed Tasks
 * Write up Plans for the future
 * Testing the new ISOs to make sure they work
-* Use Feature list to create write up for the current set up of ChampOS
 * Make sure anyone can pick up ChampOS and work on it
 
 ## Young's Completed Tasks
