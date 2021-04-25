@@ -150,4 +150,15 @@ I didn't learn much this week as I was providing time to professors while also a
 Next week, I will be doing the write ups using the feedback provided from the professors.
 
 ### Week 2 (4/19/21 - 4/25/21)
+Tasks Completed:
+* Met with Young about Capstone Night
+* Met with Young to make sure we were on the same page about this Sprint
+* Created the Backgrounds
+* Created the Plans for Future Write Up
+* Create the Access to Others Write Up
 
+The problems I had this week was timing. Young and I were on different schedules so it was hard to catch each other if either of us had a question. 
+
+I learned that github doesn't accept file uploads bigger than 25mb. I learned this because I was trying to upload the ISO.
+
+Next week is making the presentation and fixing up the github (after you grade sprint 4 if possible).
