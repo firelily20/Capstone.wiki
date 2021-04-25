@@ -3,7 +3,7 @@
 
 ## Lily's Completed Tasks
 * [Plans for the future](https://github.com/firelily20/Capstone/wiki/Plans-for-the-Future)
-* Created simple Background options
+* [Created simple Background options](https://docs.google.com/presentation/d/1aZ8focPI3NQ6wTKqekCn4qQ4tDZ3SeczRPuZZAaXFAs/edit?usp=sharing)
 * [Figured out how we will let others access everything](https://github.com/firelily20/Capstone/wiki/Access-to-Others)
 
 ## Young's Completed Tasks
