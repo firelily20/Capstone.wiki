@@ -4,7 +4,7 @@
 ## Lily's Completed Tasks
 * [Plans for the future](https://github.com/firelily20/Capstone/wiki/Plans-for-the-Future)
 * Created simple Background options
-* Figured out how we will let others access everything
+* [Figured out how we will let others access everything](https://github.com/firelily20/Capstone/wiki/Access-to-Others)
 
 ## Young's Completed Tasks
 * Fix VPN
