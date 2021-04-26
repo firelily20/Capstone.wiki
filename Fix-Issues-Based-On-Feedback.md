@@ -7,11 +7,10 @@ Various professors had mentioned that the background was a bit too colorful. The
 2. Rename and replace "default_background.jpg" with the new background image.
 
 ### Snapshot Error with Shutter
-The source of this error was due to a command I had run when creating the ISO. After googling the error, it was found that Shutter had to be installed after the installation of the OS for it to be fully functional. Our solution was to install Flamshot instead. 
+The source of this error was due to a command I had run when creating the ISO. After googling the error, it was found that Shutter had to be installed after the installation of the OS for it to be fully functional. Our solution was to install Flameshot instead.
 
 ### Updated the sources.list
 
-### Removing unnecessary packages
 
 ### Enabling/Editing Firewall
 
