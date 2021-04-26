@@ -5,3 +5,6 @@ After sending the ISO out to the professors, it was found that more tools could 
 1. gimp
 2. vlc
 3. Powershell Core
+
+## Notes
+* Licensed tools were not included due to the nature of licensing.
