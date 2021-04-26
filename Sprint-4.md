@@ -7,7 +7,7 @@
 * [Figured out how we will let others access everything](https://github.com/firelily20/Capstone/wiki/Access-to-Others)
 
 ## Young's Completed Tasks
-* [Fix RDP](https://github.com/firelily20/Capstone/wiki/Fix-RDP)
+* [Fix VPN](https://github.com/firelily20/Capstone/wiki/Fix-VPN)
 * [Fix Issues Based on Feedback](https://github.com/firelily20/Capstone/wiki/Fix-Issues-Based-On-Feedback)
 * [New Tools Installed](https://github.com/firelily20/Capstone/wiki/New-Tools-Installed)
 * [Feature List](https://github.com/firelily20/Capstone/wiki/Feature-List)
