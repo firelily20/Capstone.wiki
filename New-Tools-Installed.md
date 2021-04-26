@@ -2,10 +2,10 @@ _This page will be used to explains new tools that were installed after receivin
 
 ### New Tools
 After sending the ISO out to the professors, it was found that more tools could be installed on the ISO. Below is a list of tools that professors recommend also install:
-1. (GIMP)[https://github.com/firelily20/Capstone/wiki/GIMP]
-2. (VLC)[https://github.com/firelily20/Capstone/wiki/VLC]
-3. (Powershell Core)[https://github.com/firelily20/Capstone/wiki/Powershell-Core]
-4. (Flameshot)[https://github.com/firelily20/Capstone/wiki/Flameshot]
+1. [GIMP](https://github.com/firelily20/Capstone/wiki/GIMP)
+2. [VLC](https://github.com/firelily20/Capstone/wiki/VLC)
+3. [Powershell Core](https://github.com/firelily20/Capstone/wiki/Powershell-Core)
+4. [Flameshot](https://github.com/firelily20/Capstone/wiki/Flameshot)
 
 ## Notes
 * Licensed tools were not included due to the nature of licensing.
