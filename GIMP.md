@@ -6,7 +6,6 @@
 #### Installing GIMP
 1. Install GIMP on Linux Mint - _sudo apt install gimp -y_
 2. Launching GIMP - _sudo gimp_ <br>
-(10)
 
 #### Testing GIMP
 1. To test GIMP, I had downloaded an image and was able to edit it. 
