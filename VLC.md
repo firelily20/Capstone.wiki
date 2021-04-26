@@ -6,7 +6,6 @@
 #### Installing VLC
 1. Install VLC on Linux Mint - _sudo apt install vlc -y_
 2. Launching GIMP - _sudo vlc_ <br>
-(10)
 
 #### Testing VLC
 1. To test VLC, I had downloaded a video and was able to successfully play it
