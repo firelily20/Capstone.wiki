@@ -132,25 +132,34 @@ The issue I encountered was that some desktop icons I created were broken. I als
 
 Again, like last week, the skills acquired/strengthened for this week was a better understanding of how Linux ISO's works. I learned about the "/etc/skel" folder for Linux ISO's also. It is the folder that you can put stuff in so that whenever a new user is created, all of the stuff within the folder will be copied to their desktop. 
 
-For next week I plan to try and implement some professor feedback and more tetsing. 
+For next week I plan to try and implement some professor feedback and more testing. 
 
 ## Sprint 4
 ### Week 1 (4/12/21 - 4/18/21)
 Tasks completed:
+* Met with Lily
+* Submitted Capstone assignments.
+* Edited ISO
+* Read the Professor feedback
 
-The issues I encountered was that 
+The issue I encountered was that a few of the professors had reported seeing some issues with a few of the applications. I originally had some trouble replicating the issues but was able to replicate a few of them in the end. Although, with trying to replicate the problems I was able to find more problems to look into!
 
-In terms of skills acquired/strengthened, 
+In terms of skills acquired/strengthened, I learned more about Linux troubleshooting. Most of the time I only troubleshooting Windows environments. Its always fun to further my troubleshooting abilities. 
 
-For next week, 
+For next week, I plan to install some new tools that professors have suggested. Continue editing the ISO and working out more kinks. 
 
 
 ### Week 2 (4/19/21 - 4/25/21)
 Tasks completed:
+* Met with Lily
+* Submitted Capstone assignments.
+* Edited ISO
+* Installed New Tools
+* Worked out a few kinks
 
-The issues I encountered was that 
+The issues I encountered were similar to the beginning of the project. One of the tools, XRDP, just wasn't working. I had installed it a couple of ways, but finally, find the solution that worked on a blog post. Other than that, I had a few issues trying to fix kinks that I was able to overcome. 
 
-In terms of skills acquired/strengthened, 
+In terms of skills acquired/strengthened, I had learned about connecting to Linux machines. I had originally thought that the only real ways to connect to a Linux machine were through SSH or VNC. I didn't know that you could actually RDP into a Linux machine. 
 
-For next week, 
+For next week, I plan to help Lily clean up the GitHub and further work out kinks. A few of the kinks arent OS breaking, but more quality of life upgrades. 
 
