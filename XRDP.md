@@ -3,7 +3,7 @@
 <br>
 (Note 2: All commands are in _italics_.)
 
-#### Installing GIMP
+#### Installing XRDP
 1. Install XRDP on Linux Mint - _sudo apt install xrdp xorgxrdp -y_
 2. Adding XRDP to envrioement - _echo env -u SESSION_MANAGER -u DBUS_SESSION_BUS_ADDRESS cinnamon-session>~/.xsession_
 
