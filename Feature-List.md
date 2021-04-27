@@ -1,6 +1,6 @@
 _This page will list all of the unique features of ChampOS_
 
-### Master Tool List
+## Master Tool List
 1. [Remmina](https://github.com/firelily20/Capstone/wiki/Remmina)
 2. [SSH Server and Client](https://github.com/firelily20/Capstone/wiki/SSH)
 3. [Wireshark](https://github.com/firelily20/Capstone/wiki/Wireshark)
