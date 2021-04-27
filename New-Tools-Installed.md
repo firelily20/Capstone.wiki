@@ -7,6 +7,7 @@ After sending the ISO out to the professors, it was found that more tools could 
 3. [Powershell Core](https://github.com/firelily20/Capstone/wiki/Powershell-Core)
 4. [Flameshot](https://github.com/firelily20/Capstone/wiki/Flameshot)
 5. [XRDP](https://github.com/firelily20/Capstone/wiki/XRDP)
+6. [Virtual Box](https://github.com/firelily20/Capstone/wiki/Virtual-Box)
 
 ## Notes
 * Licensed tools were not included due to the nature of licensing.
