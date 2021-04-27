@@ -12,9 +12,7 @@ The source of this error was due to a command I had run when creating the ISO. A
 
 ## Unfinished Issues
 
-### Updated the sources.list
-
-### Enabling/Editing Firewall
-
-### RDP Issue
+* Updated the sources.list
+* Enabling/Editing Firewall
+* RDP Issue
 
