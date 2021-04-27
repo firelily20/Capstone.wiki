@@ -10,7 +10,3 @@
 #### Testing Virtual Box
 1. Launched Virtual box. No issues on the first launch.
 2. Downloaded and ISO and was able to successfully create a virtual image. 
-
-
-#### References: 
-https://computingforgeeks.com/how-to-install-gimp-2-10-on-linux-mint-19/
