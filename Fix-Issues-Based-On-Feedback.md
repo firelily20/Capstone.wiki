@@ -10,7 +10,7 @@ Various professors had mentioned that the background was a bit too colorful. The
 ### Snapshot Error with Shutter
 The source of this error was due to a command I had run when creating the ISO. After googling the error, it was found that Shutter had to be installed after the installation of the OS for it to be fully functional. Our solution was to install Flameshot instead.
 
-## Unfinished Issues
+## Unfinished/In Progress Issues
 
 * Updated the sources.list
 * Enabling/Editing Firewall
