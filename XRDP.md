@@ -6,6 +6,7 @@
 #### Installing XRDP
 1. Install XRDP on Linux Mint - _sudo apt install xrdp xorgxrdp -y_
 2. Adding XRDP to envrioement - _echo env -u SESSION_MANAGER -u DBUS_SESSION_BUS_ADDRESS cinnamon-session>~/.xsession_
+3. Adding RDP to the firewall - _sudo ufw allow 3390/tcp_
 
 #### Testing XRDP
 1. To test GIMP, I had created a new virtual machine with the ChampOS ISO. 
