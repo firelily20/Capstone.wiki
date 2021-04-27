@@ -16,7 +16,9 @@
 
 ## Demos
 * [Lily's Demo](https://drive.google.com/file/d/12vHJ_E42PG3jiLqGXjM3LjC7lIh4C9LM/view)
-* [Young's Demo](https://drive.google.com/file/d/17YJ8xYvHyqlbiw0btoMxotcfrQVnNOnz/view?usp=sharing)
+* [Young's Demo](https://drive.google.com/file/d/17YJ8xYvHyqlbiw0btoMxotcfrQVnNOnz/view)
+
+Just in case it doesn't work again. The link to Young's demo is: https://drive.google.com/file/d/17YJ8xYvHyqlbiw0btoMxotcfrQVnNOnz/view
 
 ## References
 [References Page](https://github.com/firelily20/Capstone/wiki/Reference-Page)
