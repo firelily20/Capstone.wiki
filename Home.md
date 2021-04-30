@@ -1,15 +1,18 @@
 ### Description of ChampOS *Needs to be updated!!!!* 
-A Linux distribution for cyber.local. It is a service-based project with the customers being Devin, Duane, and Adam G. Young Chen and Lily Jackson are working as a team on this project. \
-ChampOS will have commonly used security tools and other tools that would be needed for classes that could be used anywhere.  
+ChampOS is a specialized Linux distribution for Champlain College's cyber.local network. This network is separate from the main network for the students who are studying Computer Networking and Cybersecurity (CNCS). ChampOS was built with CNCS courses in mind. This was built for professors at Champlain College to use in their classes and the cyber.local labs on campus. 
 
 ### ChampOS ISO 
 [Final ISO]()
+
+### Feature List
+Below is a link that has all of the current tools and features to ChampOS. \
+[Feature List](https://github.com/firelily20/Capstone/wiki/Feature-List)
 
 ### Relevant Documentation
 
 
 ### The Future of ChampOS
-The below link details our suggestions for how ChampOS can grow. These suggestions came from feedback for professors as well as things we noticed. 
+The below link details our suggestions for how ChampOS can grow. These suggestions came from feedback for professors as well as things we noticed. \
 [Future Plans](https://github.com/firelily20/Capstone/wiki/Plans-for-the-Future)
 
 ### Reference Page
