@@ -21,5 +21,5 @@ The below link has all of the references that we used throughout this project an
 [References Page](https://github.com/firelily20/Capstone/wiki/Reference-Page)
 
 ### All Links for Each Semester
-[Semester 1 Links](https://github.com/firelily20/Capstone/wiki/Semester-1-(Fall-2020))
+[Semester 1 Links](https://github.com/firelily20/Capstone/wiki/Semester-1-(Fall-2020)) \
 [Semester 2 Links](https://github.com/firelily20/Capstone/wiki/Semester-2-(Spring-2021))
