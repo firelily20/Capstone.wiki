@@ -9,7 +9,8 @@ Below is a link that has all of the current tools and features to ChampOS. \
 [Feature List](https://github.com/firelily20/Capstone/wiki/Feature-List)
 
 ### Relevant Documentation
-
+Below links to the relevant documentation for how ChampOS was created and how to set it up. \
+[Relevant Documentation](https://github.com/firelily20/Capstone/wiki/Relevant-Documentation)
 
 ### The Future of ChampOS
 The below link details our suggestions for how ChampOS can grow. These suggestions came from feedback for professors as well as things we noticed. \
