@@ -1,4 +1,4 @@
-### Description of ChampOS *Needs to be updated!!!!* 
+### Description of ChampOS 
 ChampOS is a specialized Linux distribution for Champlain College's cyber.local network. This network is separate from the main network for the students who are studying Computer Networking and Cybersecurity (CNCS). ChampOS was built with CNCS courses in mind. This was built for professors at Champlain College to use in their classes and the cyber.local labs on campus. 
 
 ### ChampOS ISO 
