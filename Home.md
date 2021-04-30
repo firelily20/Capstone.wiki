@@ -1,23 +1,21 @@
-### Description of ChampOS
+### Description of ChampOS *Needs to be updated!!!!* 
 A Linux distribution for cyber.local. It is a service-based project with the customers being Devin, Duane, and Adam G. Young Chen and Lily Jackson are working as a team on this project. \
 ChampOS will have commonly used security tools and other tools that would be needed for classes that could be used anywhere.  
 
 ### ChampOS ISO 
 [Final ISO]()
 
-### Links
-[Semester 2 Kanban](https://github.com/firelily20/Capstone/projects/2)
+### Relevant Documentation
 
-Sprints:
-* [Sprint 1](https://github.com/firelily20/Capstone/wiki/Sprint-1)
-* [Sprint 2](https://github.com/firelily20/Capstone/wiki/Sprint-2) 
-* [Sprint 3](https://github.com/firelily20/Capstone/wiki/Sprint-3)
-* [Sprint 4](https://github.com/firelily20/Capstone/wiki/Sprint-4)
 
-Reflections:
-* [Young's Reflections](https://github.com/firelily20/Capstone/wiki/Young's-Reflections)
-* [Lily's Reflections](https://github.com/firelily20/Capstone/wiki/Lily's-Reflections)
+### The Future of ChampOS
+The below link details our suggestions for how ChampOS can grow. These suggestions came from feedback for professors as well as things we noticed. 
+[Future Plans](https://github.com/firelily20/Capstone/wiki/Plans-for-the-Future)
 
+### Reference Page
+The below link has all of the references that we used throughout this project and why we used them. \
 [References Page](https://github.com/firelily20/Capstone/wiki/Reference-Page)
 
+### All Links for Each Semester
 [Semester 1 Links](https://github.com/firelily20/Capstone/wiki/Semester-1-(Fall-2020))
+[Semester 2 Links](https://github.com/firelily20/Capstone/wiki/Semester-2-(Spring-2021))
