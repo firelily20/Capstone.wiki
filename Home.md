@@ -1,9 +1,9 @@
-## ChampOS 
-*Made with Linux Mint*
-
-### Description
+### Description of ChampOS
 A Linux distribution for cyber.local. It is a service-based project with the customers being Devin, Duane, and Adam G. Young Chen and Lily Jackson are working as a team on this project. \
 ChampOS will have commonly used security tools and other tools that would be needed for classes that could be used anywhere.  
+
+### ChampOS ISO 
+[Final ISO]()
 
 ### Links
 [Semester 2 Kanban](https://github.com/firelily20/Capstone/projects/2)
