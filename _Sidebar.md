@@ -1,7 +1,11 @@
 ### **Important Links**
+***
 #### [Home](https://github.com/firelily20/Capstone/wiki) 
+***
 #### [ChampOS ISO]()
+***
 #### [Feature List](https://github.com/firelily20/Capstone/wiki/Feature-List)
+***
 #### [Relevant Documentation](https://github.com/firelily20/Capstone/wiki/Relevant-Documentation)
 #### [Future of ChampOS](https://github.com/firelily20/Capstone/wiki/Plans-for-the-Future)
 #### [References Page](https://github.com/firelily20/Capstone/wiki/Reference-Page)
