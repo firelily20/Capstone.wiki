@@ -18,7 +18,7 @@ The cyber.local network has various network shares that students can utilize.
 2. Click on "File"
 3. Select "Connect to Server..."
 4. Input the following: <br>
->     Server: 192.168.4.13
+>     Server: FOUDN IN README
 >     Type: Windows Share 
 >     Share: (blank) 
 >     Folder: (Choose one of the following: ISOS or Software or VMS) 
