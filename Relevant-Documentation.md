@@ -4,4 +4,4 @@
 ### [Setting Up and Using Cubic](https://github.com/firelily20/Capstone/wiki/ISO-Creation)
 ### [Editing the ISO with Cubic](https://github.com/firelily20/Capstone/wiki/ISO-Creation)
 ### [All Tool Documentation](https://github.com/firelily20/Capstone/wiki/Feature-List)
-### 
+### [ISO Changes List](https://github.com/firelily20/Capstone/wiki/ISO-Changes-List)
