@@ -21,7 +21,7 @@ The cyber.local network has various network shares that students can utilize.
 >     Server: FOUND IN README
 >     Type: Windows Share 
 >     Share: (blank) 
->     Folder: (Choose one of the following: ISOS or Software or VMS) 
+>     Folder: FOUND IN README
 >     Domain Name: cyber.local
 >     User name: (cyber.local username) (Example: harry.potter) 
 >     Password: (cyber.local password 
