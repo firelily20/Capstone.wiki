@@ -1,6 +1,6 @@
-Final:
-[Presentation](https://docs.google.com/presentation/d/1Rff-jbSOO-kBoJYiY0UhGImHtt9wT3cXUOFTzS0Z2HU/edit?usp=sharing)
-[Demo](https://drive.google.com/file/d/1JRgcBe8pjOyaB4-I4bR67DgDmGlXmIVq/view?usp=sharing)
+Final: 
+* [Presentation](https://docs.google.com/presentation/d/1Rff-jbSOO-kBoJYiY0UhGImHtt9wT3cXUOFTzS0Z2HU/edit?usp=sharing)
+* [Demo](https://drive.google.com/file/d/1JRgcBe8pjOyaB4-I4bR67DgDmGlXmIVq/view?usp=sharing)
 
 Sprints:
 * [Sprint 1](https://github.com/firelily20/Capstone/wiki/Sprint-1)
